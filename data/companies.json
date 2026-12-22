@@ -4040,17 +4040,69 @@
    "name": "セブン＆アイ・ホールディングス",
    "code": "3382",
    "group": "小売業",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「小売業」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "国内・海外のコンビニエンスストア事業を中心とする小売グループ。決算期は2月期。2026年2月期はイトーヨーカ堂等を含む事業の分離（連結除外）により、営業収益・総資産が大きく減っており、前期との単純比較に注意。売上高欄は営業収益。",
+   "commentary": "営業収益は11.47兆円→11.97兆円→10.43兆円と2026年2月期に12.9%減ったが、これは事業分離の影響が大きく、営業利益は5,342億円→4,210億円→4,230億円と横ばい、営業利益率は3.5%→4.1%へ改善した。純利益は1,731億円→2,928億円へ増えたが、前期の特別損失（減損等）が大きかった反動を含む。営業CFは6,667億円、自己資本比率は39.6%へ上昇した。",
+   "nextCheck": "事業分離後の国内・海外コンビニ事業の営業利益構成と、のれんの水準。",
    "sources": [
+    {
+     "title": "セブン＆アイ・ホールディングス 2026年2月期 決算短信〔日本基準〕（連結）（JPX）",
+     "date": "2026-04-09",
+     "url": "https://www2.jpx.co.jp/disc/33820/081220260408500472_tse-acedjpsm-33820-20260409333820-ixbrl.htm"
+    },
+    {
+     "title": "株探「業績・財務推移」（セブン＆アイ・ホールディングス）",
+     "date": "2026-12-23",
+     "url": "https://kabutan.jp/stock/finance?code=3382"
+    },
     {
      "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
      "date": "2026-12-21",
      "url": "https://indexes.nikkei.co.jp/nkave/index/component"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "fiscalYearEnd": "2月期",
+   "latestPeriod": "2026年2月期",
+   "metrics": {
+    "revenue": "104,302.7億円",
+    "operatingProfit": "4,229.9億円",
+    "operatingMargin": "4.1%",
+    "netIncome": "2,927.6億円",
+    "equityRatio": "39.6%",
+    "operatingCF": "6,667.4億円"
+   },
+   "history": [
+    {
+     "period": "2024年2月期",
+     "revenue": 114717.5,
+     "operatingProfit": 5342.5,
+     "operatingMargin": 4.7,
+     "netIncome": 2246.2,
+     "equityRatio": 35.1,
+     "operatingCF": 6730.1
+    },
+    {
+     "period": "2025年2月期",
+     "revenue": 119727.6,
+     "operatingProfit": 4209.9,
+     "operatingMargin": 3.5,
+     "netIncome": 1730.7,
+     "equityRatio": 35.4,
+     "operatingCF": 8764.6
+    },
+    {
+     "period": "2026年2月期",
+     "revenue": 104302.7,
+     "operatingProfit": 4229.9,
+     "operatingMargin": 4.1,
+     "netIncome": 2927.6,
+     "equityRatio": 39.6,
+     "operatingCF": 6667.4
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-23確認。数値は出典の百万円表示を億円に換算（小数第1位）。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "7453",
@@ -4125,17 +4177,69 @@
    "name": "イオン",
    "code": "8267",
    "group": "小売業",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「小売業」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "GMS・スーパーマーケット、ヘルス＆ウエルネス、総合金融、ディベロッパー等を営む小売グループ。決算期は2月期。売上高欄は営業収益。自己資本比率は金融事業を含むため低く、金融を除く会社開示値は2026年2月期14.3%。",
+   "commentary": "営業収益は9.55兆円→10.13兆円→10.72兆円、営業利益は2,508億円→2,377億円→2,705億円と2026年2月期に回復し、営業利益率は2.5%。親会社帰属当期純利益は447億円→272億円→727億円と振れが大きく、2026年2月期は段階取得に係る差益等の特別利益を含む。営業CFは金融事業の動きを含み2026年2月期1.13兆円と大きく、店舗投資だけで説明できない点に注意。",
+   "nextCheck": "特別損益を除いた純利益の水準と、金融を除く自己資本比率・事業別営業利益。",
    "sources": [
+    {
+     "title": "イオン 2026年2月期 決算短信〔日本基準〕（連結）（JPX）",
+     "date": "2026-04-09",
+     "url": "https://www2.jpx.co.jp/disc/82670/081220260408599944_tse-acedjpsm-82670-20260409382670-ixbrl.htm"
+    },
+    {
+     "title": "株探「業績・財務推移」（イオン）",
+     "date": "2026-12-23",
+     "url": "https://kabutan.jp/stock/finance?code=8267"
+    },
     {
      "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
      "date": "2026-12-21",
      "url": "https://indexes.nikkei.co.jp/nkave/index/component"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "fiscalYearEnd": "2月期",
+   "latestPeriod": "2026年2月期",
+   "metrics": {
+    "revenue": "107,153.4億円",
+    "operatingProfit": "2,704.6億円",
+    "operatingMargin": "2.5%",
+    "netIncome": "726.8億円",
+    "equityRatio": "7.9%",
+    "operatingCF": "11,265.9億円"
+   },
+   "history": [
+    {
+     "period": "2024年2月期",
+     "revenue": 95535.6,
+     "operatingProfit": 2508.2,
+     "operatingMargin": 2.6,
+     "netIncome": 446.9,
+     "equityRatio": 8.1,
+     "operatingCF": 3684.9
+    },
+    {
+     "period": "2025年2月期",
+     "revenue": 101348.8,
+     "operatingProfit": 2377.5,
+     "operatingMargin": 2.3,
+     "netIncome": 271.7,
+     "equityRatio": 7.7,
+     "operatingCF": 5662.2
+    },
+    {
+     "period": "2026年2月期",
+     "revenue": 107153.4,
+     "operatingProfit": 2704.6,
+     "operatingMargin": 2.5,
+     "netIncome": 726.8,
+     "equityRatio": 7.9,
+     "operatingCF": 11265.9
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-23確認。数値は出典の百万円表示を億円に換算（小数第1位）。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "9843",
@@ -4193,17 +4297,69 @@
    "name": "オリエンタルランド",
    "code": "4661",
    "group": "サービス",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「サービス」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "東京ディズニーリゾート（テーマパーク・ホテル等）を運営する。売上高の約8割はテーマパーク事業。",
+   "commentary": "売上高は6,185億円→6,794億円→7,045億円と3期連続で増え過去最高水準だが、営業利益は1,654億円→1,721億円→1,684億円と2026年3月期に微減し、営業利益率は26.8%→23.9%へ低下した（人件費・諸経費の増加）。営業CFは1,800億円前後を維持し、自己資本比率は67.5%と厚い。",
+   "nextCheck": "増収ペースに対する営業利益率の低下要因と、設備投資（投資CF）の水準。",
    "sources": [
+    {
+     "title": "オリエンタルランド 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+     "date": "2026-04-28",
+     "url": "https://www2.jpx.co.jp/disc/46610/081220260427511455_tse-acedjpsm-46610-20260428346610-ixbrl.htm"
+    },
+    {
+     "title": "株探「業績・財務推移」（オリエンタルランド）",
+     "date": "2026-12-23",
+     "url": "https://kabutan.jp/stock/finance?code=4661"
+    },
     {
      "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
      "date": "2026-12-21",
      "url": "https://indexes.nikkei.co.jp/nkave/index/component"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "7,045.4億円",
+    "operatingProfit": "1,684.1億円",
+    "operatingMargin": "23.9%",
+    "netIncome": "1,218.8億円",
+    "equityRatio": "67.5%",
+    "operatingCF": "1,812.8億円"
+   },
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 6184.9,
+     "operatingProfit": 1654.4,
+     "operatingMargin": 26.7,
+     "netIncome": 1202.2,
+     "equityRatio": 70.1,
+     "operatingCF": 1976.7
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 6793.7,
+     "operatingProfit": 1721.1,
+     "operatingMargin": 25.3,
+     "netIncome": 1241.6,
+     "equityRatio": 67.9,
+     "operatingCF": 1953.9
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 7045.4,
+     "operatingProfit": 1684.1,
+     "operatingMargin": 23.9,
+     "netIncome": 1218.8,
+     "equityRatio": 67.5,
+     "operatingCF": 1812.8
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-23確認。数値は出典の百万円表示を億円に換算（小数第1位）。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "4751",
@@ -4244,17 +4400,66 @@
    "name": "日本郵政",
    "code": "6178",
    "group": "サービス",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「サービス」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "日本郵便、ゆうちょ銀行、かんぽ生命を傘下に持つ。銀行・保険を含むため営業利益は定義されず、売上高欄は経常収益、利益欄は経常利益を示す。自己資本比率は総資産289兆円（貯金・保険負債を含む）に対する比率で、一般事業会社とは水準が大きく異なる。",
+   "commentary": "経常収益は11.98兆円→11.47兆円→11.44兆円と横ばい、経常利益は6,683億円→8,146億円→1.07兆円と増えたが、親会社帰属当期純利益は2,687億円→3,706億円→3,746億円にとどまる（非支配株主帰属分が大きい）。営業CFは銀行・保険の資金運用の動きで期ごとに兆円単位で振れ、2026年3月期は-10.34兆円。本業の稼ぎはセグメント別の経常利益で読む必要がある。",
+   "nextCheck": "郵便・物流、銀行、生命保険のセグメント別経常利益と、親会社帰属利益への換算。",
    "sources": [
+    {
+     "title": "日本郵政 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+     "date": "2026-05-15",
+     "url": "https://www2.jpx.co.jp/disc/61780/081220260513531522_tse-acedjpsm-61780-20260515361780-ixbrl.htm"
+    },
+    {
+     "title": "株探「業績・財務推移」（日本郵政）",
+     "date": "2026-12-23",
+     "url": "https://kabutan.jp/stock/finance?code=6178"
+    },
     {
      "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
      "date": "2026-12-21",
      "url": "https://indexes.nikkei.co.jp/nkave/index/component"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "114,405.9億円（経常収益）",
+    "operatingProfit": "—（経常利益 10,749.7億円）",
+    "operatingMargin": "—",
+    "netIncome": "3,745.6億円",
+    "equityRatio": "3.4%",
+    "operatingCF": "-103,383.4億円"
+   },
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 119821.5,
+     "alternativeProfit": 6683.2,
+     "netIncome": 2686.8,
+     "equityRatio": 3.4,
+     "operatingCF": -23590.5
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 114683.7,
+     "alternativeProfit": 8146.0,
+     "netIncome": 3705.6,
+     "equityRatio": 3.1,
+     "operatingCF": 27948.7
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 114405.9,
+     "alternativeProfit": 10749.7,
+     "netIncome": 3745.6,
+     "equityRatio": 3.4,
+     "operatingCF": -103383.4
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-23確認。数値は出典の百万円表示を億円に換算（小数第1位）。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "6532",
@@ -4295,17 +4500,69 @@
    "name": "ＩＮＰＥＸ",
    "code": "1605",
    "group": "鉱業",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「鉱業」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "石油・天然ガスの探鉱・開発・生産・販売を行う。決算期は12月期で、最新通期は2025年12月期。自己資本比率欄は親会社所有者帰属持分比率。",
+   "commentary": "売上収益は2.16兆円→2.27兆円→2.01兆円、営業利益は1.11兆円→1.27兆円→1.14兆円と、油価・ガス価格の影響を受けて振れるが、営業利益率は51〜56%と非常に高い。親会社帰属当期利益は3,217億円→4,273億円→3,938億円。営業CFは6,500億円超を維持し、持分比率は61.4%。法人所得税費用が大きく、税引前利益と当期利益の差が大きい点に注意。",
+   "nextCheck": "油価・為替に対する売上収益と営業利益の感応度、探鉱費・減損等の内訳。",
    "sources": [
+    {
+     "title": "ＩＮＰＥＸ 2023年12月期 決算短信〔IFRS〕（連結）（2024年12月期からのIFRS任意適用に伴う組み替え）",
+     "date": "2024-03-27",
+     "url": "https://minkabu.jp/news/media_content/2011561.pdf"
+    },
+    {
+     "title": "株探「業績・財務推移」（ＩＮＰＥＸ）",
+     "date": "2026-12-23",
+     "url": "https://kabutan.jp/stock/finance?code=1605"
+    },
     {
      "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
      "date": "2026-12-21",
      "url": "https://indexes.nikkei.co.jp/nkave/index/component"
     }
-   ]
+   ],
+   "accounting": "IFRS（2024年12月期から任意適用、2023年12月期はIFRS組み替え）",
+   "fiscalYearEnd": "12月期",
+   "latestPeriod": "2025年12月期",
+   "metrics": {
+    "revenue": "20,113.5億円",
+    "operatingProfit": "11,354.4億円",
+    "operatingMargin": "56.5%",
+    "netIncome": "3,938.4億円",
+    "equityRatio": "61.4%",
+    "operatingCF": "6,938.9億円"
+   },
+   "history": [
+    {
+     "period": "2023年12月期",
+     "revenue": 21645.2,
+     "operatingProfit": 11141.9,
+     "operatingMargin": 51.5,
+     "netIncome": 3217.1,
+     "equityRatio": 62.5,
+     "operatingCF": 7881.3
+    },
+    {
+     "period": "2024年12月期",
+     "revenue": 22658.4,
+     "operatingProfit": 12717.9,
+     "operatingMargin": 56.1,
+     "netIncome": 4273.4,
+     "equityRatio": 65.3,
+     "operatingCF": 6547.4
+    },
+    {
+     "period": "2025年12月期",
+     "revenue": 20113.5,
+     "operatingProfit": 11354.4,
+     "operatingMargin": 56.5,
+     "netIncome": 3938.4,
+     "equityRatio": 61.4,
+     "operatingCF": 6938.9
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-23確認。数値は出典の百万円表示を億円に換算（小数第1位）。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "3401",
@@ -4635,17 +4892,69 @@
    "name": "ＥＮＥＯＳホールディングス",
    "code": "5020",
    "group": "石油",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「石油」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "石油精製・販売、石油・天然ガス開発、金属（JX金属は2025年3月期に非継続事業として分離）等を営む。2024年3月期の数値は非継続事業を除いた組み替え後の値で、公表当初の売上高13.86兆円とは異なる。",
+   "commentary": "売上高は12.34兆円→12.32兆円→11.77兆円と減る一方、営業利益は3,814億円→1,061億円→4,666億円と在庫影響等で大きく振れ、営業利益率は3.1%→0.9%→4.0%。親会社帰属当期利益は2,881億円→2,261億円→2,587億円。営業CFは2024年3月期1.01兆円から5,768億円→6,200億円へ。持分比率（自己資本比率）は37.1%へ上昇した。",
+   "nextCheck": "在庫影響を除いた営業利益相当額の推移と、セグメント別の利益構成。",
    "sources": [
+    {
+     "title": "ＥＮＥＯＳホールディングス 2026年3月期 決算短信〔IFRS〕（連結）",
+     "date": "2026-05-14",
+     "url": "https://assets.minkabu.jp/news/article_media_content/urn:newsml:tdnet.info:20260512526455/010120260512526455.pdf"
+    },
+    {
+     "title": "株探「業績・財務推移」（ＥＮＥＯＳホールディングス）",
+     "date": "2026-12-23",
+     "url": "https://kabutan.jp/stock/finance?code=5020"
+    },
     {
      "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
      "date": "2026-12-21",
      "url": "https://indexes.nikkei.co.jp/nkave/index/component"
     }
-   ]
+   ],
+   "accounting": "IFRS",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "117,654.7億円",
+    "operatingProfit": "4,666.3億円",
+    "operatingMargin": "4.0%",
+    "netIncome": "2,587.3億円",
+    "equityRatio": "37.1%",
+    "operatingCF": "6,199.8億円"
+   },
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 123445.6,
+     "operatingProfit": 3814.1,
+     "operatingMargin": 3.1,
+     "netIncome": 2881.2,
+     "equityRatio": 31.8,
+     "operatingCF": 10102.8
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 123224.9,
+     "operatingProfit": 1060.9,
+     "operatingMargin": 0.9,
+     "netIncome": 2260.7,
+     "equityRatio": 35.3,
+     "operatingCF": 5768.4
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 117654.7,
+     "operatingProfit": 4666.3,
+     "operatingMargin": 4.0,
+     "netIncome": 2587.3,
+     "equityRatio": 37.1,
+     "operatingCF": 6199.8
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-23確認。数値は出典の百万円表示を億円に換算（小数第1位）。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "5101",
@@ -5566,34 +5875,138 @@
    "name": "三井不動産",
    "code": "8801",
    "group": "不動産",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「不動産」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "オフィス・商業施設の賃貸、分譲住宅、マネジメント等を営む総合デベロッパー。会社は営業利益に持分法投資損益等を加えた「事業利益」も重視する（2026年3月期4,451億円）。",
+   "commentary": "売上高は2.38兆円→2.63兆円→2.71兆円、営業利益は3,397億円→3,727億円→3,978億円と3期連続で増え、営業利益率は14%台で安定。純利益も2,246億円→2,787億円と伸びた。一方、営業CFは販売用不動産等の増減で振れが大きく、2026年3月期は1,453億円と前年の5,993億円から大きく減った。自己資本比率は32.4%。",
+   "nextCheck": "営業CFの振れの内訳（販売用不動産の取得・売却）と事業利益の構成。",
    "sources": [
+    {
+     "title": "三井不動産 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+     "date": "2026-05-13",
+     "url": "https://www2.jpx.co.jp/disc/88010/081220260512525951_tse-acedjpsm-88010-20260513388010-ixbrl.htm"
+    },
+    {
+     "title": "株探「業績・財務推移」（三井不動産）",
+     "date": "2026-12-23",
+     "url": "https://kabutan.jp/stock/finance?code=8801"
+    },
     {
      "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
      "date": "2026-12-21",
      "url": "https://indexes.nikkei.co.jp/nkave/index/component"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "27,097.5億円",
+    "operatingProfit": "3,977.9億円",
+    "operatingMargin": "14.7%",
+    "netIncome": "2,786.8億円",
+    "equityRatio": "32.4%",
+    "operatingCF": "1,452.7億円"
+   },
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 23832.9,
+     "operatingProfit": 3396.9,
+     "operatingMargin": 14.3,
+     "netIncome": 2246.5,
+     "equityRatio": 32.8,
+     "operatingCF": 2417.0
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 26253.6,
+     "operatingProfit": 3727.3,
+     "operatingMargin": 14.2,
+     "netIncome": 2488.0,
+     "equityRatio": 31.9,
+     "operatingCF": 5992.5
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 27097.5,
+     "operatingProfit": 3977.9,
+     "operatingMargin": 14.7,
+     "netIncome": 2786.8,
+     "equityRatio": 32.4,
+     "operatingCF": 1452.7
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-23確認。数値は出典の百万円表示を億円に換算（小数第1位）。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "8802",
    "name": "三菱地所",
    "code": "8802",
    "group": "不動産",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「不動産」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "丸の内等のオフィス賃貸を中心に、商業施設、住宅、海外、投資マネジメント等を営む総合デベロッパー。売上高欄は営業収益。",
+   "commentary": "営業収益は1.50兆円→1.58兆円→1.75兆円、営業利益は2,786億円→3,092億円→3,297億円と増え、営業利益率は18〜20%台。純利益は1,684億円→2,225億円と伸び、2026年3月期は投資有価証券売却益等の特別利益も寄与した。営業CFは2026年3月期5,089億円へ増え、自己資本比率は31.4%。",
+   "nextCheck": "特別利益を除いた本業の利益水準と、賃貸事業の収益構成。",
    "sources": [
+    {
+     "title": "三菱地所 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+     "date": "2026-05-13",
+     "url": "https://www2.jpx.co.jp/disc/88020/081220260512526167_tse-acedjpsm-88020-20260513388020-ixbrl.htm"
+    },
+    {
+     "title": "株探「業績・財務推移」（三菱地所）",
+     "date": "2026-12-23",
+     "url": "https://kabutan.jp/stock/finance?code=8802"
+    },
     {
      "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
      "date": "2026-12-21",
      "url": "https://indexes.nikkei.co.jp/nkave/index/component"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "17,461.5億円",
+    "operatingProfit": "3,297.3億円",
+    "operatingMargin": "18.9%",
+    "netIncome": "2,225.1億円",
+    "equityRatio": "31.4%",
+    "operatingCF": "5,089.2億円"
+   },
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 15046.9,
+     "operatingProfit": 2786.3,
+     "operatingMargin": 18.5,
+     "netIncome": 1684.3,
+     "equityRatio": 31.7,
+     "operatingCF": 3072.5
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 15798.1,
+     "operatingProfit": 3092.3,
+     "operatingMargin": 19.6,
+     "netIncome": 1893.6,
+     "equityRatio": 32.1,
+     "operatingCF": 3241.2
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 17461.5,
+     "operatingProfit": 3297.3,
+     "operatingMargin": 18.9,
+     "netIncome": 2225.1,
+     "equityRatio": 31.4,
+     "operatingCF": 5089.2
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-23確認。数値は出典の百万円表示を億円に換算（小数第1位）。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "8804",
@@ -5719,17 +6132,69 @@
    "name": "東日本旅客鉄道",
    "code": "9020",
    "group": "鉄道・バス",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「鉄道・バス」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "首都圏・東北・信越等の鉄道（運輸事業が営業収益の約7割）と生活サービス、IT・Suica等を営む。売上高欄は営業収益。",
+   "commentary": "営業収益は2.73兆円→2.89兆円→3.08兆円、営業利益は3,452億円→3,768億円→4,143億円と3期連続で増え、営業利益率は12.6%→13.4%へ緩やかに改善した。営業CFは6,881億円→7,651億円と営業利益を大きく上回る。自己資本比率は28.2%で、設備投資の大きさと合わせて読む必要がある。",
+   "nextCheck": "運輸事業の回復ペースと営業利益率、設備投資と有利子負債のバランス。",
    "sources": [
+    {
+     "title": "東日本旅客鉄道 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+     "date": "2026-04-30",
+     "url": "https://www2.jpx.co.jp/disc/90200/081220260427512212_tse-acedjpsm-90200-20260430390200-ixbrl.htm"
+    },
+    {
+     "title": "株探「業績・財務推移」（東日本旅客鉄道）",
+     "date": "2026-12-23",
+     "url": "https://kabutan.jp/stock/finance?code=9020"
+    },
     {
      "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
      "date": "2026-12-21",
      "url": "https://indexes.nikkei.co.jp/nkave/index/component"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "30,846.8億円",
+    "operatingProfit": "4,142.6億円",
+    "operatingMargin": "13.4%",
+    "netIncome": "2,478.5億円",
+    "equityRatio": "28.2%",
+    "operatingCF": "7,650.7億円"
+   },
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 27301.2,
+     "operatingProfit": 3451.6,
+     "operatingMargin": 12.6,
+     "netIncome": 1964.5,
+     "equityRatio": 27.8,
+     "operatingCF": 6881.0
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 28875.5,
+     "operatingProfit": 3767.9,
+     "operatingMargin": 13.0,
+     "netIncome": 2242.8,
+     "equityRatio": 28.1,
+     "operatingCF": 7322.5
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 30846.8,
+     "operatingProfit": 4142.6,
+     "operatingMargin": 13.4,
+     "netIncome": 2478.5,
+     "equityRatio": 28.2,
+     "operatingCF": 7650.7
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-23確認。数値は出典の百万円表示を億円に換算（小数第1位）。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "9021",
@@ -5753,17 +6218,69 @@
    "name": "東海旅客鉄道",
    "code": "9022",
    "group": "鉄道・バス",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「鉄道・バス」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "東海道新幹線を中心に在来線、流通・不動産等を営む。売上高欄は営業収益。",
+   "commentary": "営業収益は1.71兆円→1.83兆円→2.01兆円、営業利益は6,074億円→7,028億円→8,302億円と3期連続で増え、営業利益率は35.5%→41.4%へ上昇した。営業CFも6,000億円超〜7,482億円で、自己資本比率は46.6%へ改善。中央新幹線関連の建設投資が投資CFに大きく表れる点に注意。",
+   "nextCheck": "輸送量・営業利益率41%台の持続性と、中央新幹線建設に伴う投資・負債の推移。",
    "sources": [
+    {
+     "title": "東海旅客鉄道 2026年3月期 決算短信〔日本基準〕（連結）",
+     "date": "2026-04-28",
+     "url": "https://jr-central.co.jp/news/release/_pdf/000045546.pdf"
+    },
+    {
+     "title": "株探「業績・財務推移」（東海旅客鉄道）",
+     "date": "2026-12-23",
+     "url": "https://kabutan.jp/stock/finance?code=9022"
+    },
     {
      "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
      "date": "2026-12-21",
      "url": "https://indexes.nikkei.co.jp/nkave/index/component"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "20,062.2億円",
+    "operatingProfit": "8,301.7億円",
+    "operatingMargin": "41.4%",
+    "netIncome": "5,528.7億円",
+    "equityRatio": "46.6%",
+    "operatingCF": "7,481.9億円"
+   },
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 17104.1,
+     "operatingProfit": 6073.8,
+     "operatingMargin": 35.5,
+     "netIncome": 3844.1,
+     "equityRatio": 41.9,
+     "operatingCF": 6728.8
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 18318.5,
+     "operatingProfit": 7027.9,
+     "operatingMargin": 38.4,
+     "netIncome": 4584.2,
+     "equityRatio": 44.6,
+     "operatingCF": 6245.5
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 20062.2,
+     "operatingProfit": 8301.7,
+     "operatingMargin": 41.4,
+     "netIncome": 5528.7,
+     "equityRatio": 46.6,
+     "operatingCF": 7481.9
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-23確認。数値は出典の百万円表示を億円に換算（小数第1位）。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "9064",
