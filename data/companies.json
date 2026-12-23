@@ -2986,34 +2986,128 @@
    "name": "スズキ",
    "code": "7269",
    "group": "自動車",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「自動車」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "軽自動車・小型車と二輪車のメーカー。インド（マルチ・スズキ）を中心に海外比率が高い。",
+   "commentary": "売上収益は5兆3,575億円→5兆8,252億円→6兆2,930億円と3期連続で増えたが、2026年3月期の営業利益は6,229億円と小幅減益で営業利益率は9.2%→9.9%→9.9%と横ばい圏、純利益は4,393億円へ増えた。営業CFは5,018億円→7,175億円へ増加し、親会社所有者帰属持分比率は51.0%まで上昇している。",
+   "nextCheck": "インド市場の販売動向と、増収に対する営業利益率の維持可否。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "title": "スズキ 2026年3月期 決算短信〔IFRS〕（連結）（会社IR）",
+     "date": "2026-05-14",
+     "url": "https://www.suzuki.co.jp/ir/library/financialaffairs/pdf/2026_fin/financialaffairs.pdf"
+    },
+    {
+     "title": "JINGI「スズキ株式会社（7269）企業解析」（有価証券報告書ベース集計）",
+     "date": "2026-12-24",
+     "url": "https://www.jingi.ai/7269"
     }
-   ]
+   ],
+   "accounting": "IFRS",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "62,929.7億円",
+    "operatingProfit": "6,229.1億円",
+    "operatingMargin": "9.9%",
+    "netIncome": "4,392.7億円",
+    "equityRatio": "51.0%",
+    "operatingCF": "7,175.4億円"
+   },
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 53575.2,
+     "operatingProfit": 4938.3,
+     "operatingMargin": 9.2,
+     "netIncome": 3170.2,
+     "equityRatio": 47.2,
+     "operatingCF": 5017.9
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 58251.6,
+     "operatingProfit": 6428.5,
+     "operatingMargin": 11.0,
+     "netIncome": 4160.5,
+     "equityRatio": 49.6,
+     "operatingCF": 6697.8
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 62929.7,
+     "operatingProfit": 6229.1,
+     "operatingMargin": 9.9,
+     "netIncome": 4392.7,
+     "equityRatio": 51.0,
+     "operatingCF": 7175.4
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-24確認。数値は出典の百万円表示を億円に換算（小数第1位）。equityRatioは親会社所有者帰属持分比率。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "7270",
    "name": "ＳＵＢＡＲＵ",
    "code": "7270",
    "group": "自動車",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「自動車」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "北米比率の高い自動車メーカー（レガシィ・フォレスター等）と航空宇宙事業。",
+   "commentary": "売上収益は4兆7,029億円→4兆6,858億円→4兆7,850億円と横ばい圏だが、営業利益は4,682億円→4,053億円→401億円と2026年3月期に急減し、営業利益率は0.8%、純利益も908億円まで落ち込んだ。営業CFは7,677億円→3,582億円へ減少したもののプラスを維持し、親会社所有者帰属持分比率は50.6%と厚い。",
+   "nextCheck": "営業利益急減の要因（関税・為替・販売奨励金等の開示）と、その一過性かどうかの見極め。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "title": "ＳＵＢＡＲＵ 2026年3月期 決算短信〔IFRS〕（連結）（JPX）",
+     "date": "2026-05-15",
+     "url": "https://www2.jpx.co.jp/disc/72700/081220260514535884_tse-acedifsm-72700-20260515372700-ixbrl.htm"
+    },
+    {
+     "title": "LIMO＆ファイナンス「SUBARU（7270）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "date": "2026-12-24",
+     "url": "https://finance.limo.media/stocks/7270/financials"
     }
-   ]
+   ],
+   "accounting": "IFRS",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "47,849.7億円",
+    "operatingProfit": "401.2億円",
+    "operatingMargin": "0.8%",
+    "netIncome": "908.4億円",
+    "equityRatio": "50.6%",
+    "operatingCF": "3,582.3億円"
+   },
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 47029.5,
+     "operatingProfit": 4682.0,
+     "operatingMargin": 10.0,
+     "netIncome": 3850.8,
+     "equityRatio": 53.2,
+     "operatingCF": 7676.6
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 46857.6,
+     "operatingProfit": 4053.1,
+     "operatingMargin": 8.6,
+     "netIncome": 3380.6,
+     "equityRatio": 53.3,
+     "operatingCF": 4921.4
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 47849.7,
+     "operatingProfit": 401.2,
+     "operatingMargin": 0.8,
+     "netIncome": 908.4,
+     "equityRatio": 50.6,
+     "operatingCF": 3582.3
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-24確認。数値は出典の百万円表示を億円に換算（小数第1位）。equityRatioは親会社所有者帰属持分比率。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "7272",
@@ -3411,17 +3505,64 @@
    "name": "オリックス",
    "code": "8591",
    "group": "その他金融",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「その他金融」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "リース・融資、不動産、生命保険、海外事業等を手がける総合金融グループ。営業収益には金融収益や保険料収入等を含む。",
+   "commentary": "営業収益は2兆8,144億円→2兆8,748億円→3兆3,308億円と増え、2026年3月期は米国子会社のファンド評価益やGreenko株式譲渡に伴う評価益等で有価証券売却・評価損益が膨らみ、営業利益4,562億円・純利益4,473億円と大きく伸びた。営業CFは1兆2,434億円→1兆3,696億円と安定してプラスだが、投資CFの流出も大きく、株主資本比率は24.9%にとどまる（金融業態のため製造業とは水準が異なる）。",
+   "nextCheck": "評価益など一過性要因を除いた基礎収益の推移と、投資・資金調達のバランス。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "title": "オリックス 2026年3月期 決算短信〔米国基準〕（連結）（JPX）",
+     "date": "2026-05-11",
+     "url": "https://www2.jpx.co.jp/disc/85910/081220260507518852_tse-acedussm-85910-20260511385910-ixbrl.htm"
+    },
+    {
+     "title": "LIMO＆ファイナンス「オリックス（8591）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "date": "2026-12-24",
+     "url": "https://finance.limo.media/stocks/8591/financials"
     }
-   ]
+   ],
+   "accounting": "米国基準（US GAAP）",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "33,308.3億円",
+    "operatingProfit": "4,562.5億円",
+    "operatingMargin": "13.7%",
+    "netIncome": "4,472.6億円",
+    "equityRatio": "24.9%",
+    "operatingCF": "13,695.7億円"
+   },
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 28143.6,
+     "operatingProfit": 3607.1,
+     "operatingMargin": 12.8,
+     "netIncome": 3461.3,
+     "equityRatio": 24.1,
+     "operatingCF": 12434.0
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 28748.2,
+     "operatingProfit": 3318.3,
+     "operatingMargin": 11.5,
+     "netIncome": 3516.3,
+     "equityRatio": 24.2,
+     "operatingCF": 13001.9
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 33308.3,
+     "operatingProfit": 4562.5,
+     "operatingMargin": 13.7,
+     "netIncome": 4472.6,
+     "equityRatio": 24.9,
+     "operatingCF": 13695.7
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-24確認。数値は出典の百万円表示を億円に換算（小数第1位）。revenueは営業収益、equityRatioは株主資本比率。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "8697",
@@ -3462,34 +3603,117 @@
    "name": "野村ホールディングス",
    "code": "8604",
    "group": "証券",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「証券」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "野村證券を中核とする証券・投資銀行グループ。営業利益の概念がないため、収益合計と税引前利益・純利益で見る。",
+   "commentary": "収益合計は4兆1,573億円→4兆7,367億円→4兆7,585億円と横ばいに近づいたが、金融費用控除後の収益は2026年3月期に2兆1,677億円（前期比+14.5%）へ増え、税引前利益5,398億円・純利益3,621億円と増益が続いた。営業CFはトレーディング資産等の増減で大きく振れ2026年3月期は△8,430億円、株主資本比率は5.9%と証券業態特有の低水準である。",
+   "nextCheck": "金融費用控除後収益の伸びの持続性と、費用計（金融費用以外）の増加ペース。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "title": "野村ホールディングス 2026年3月期 決算短信〔米国基準〕（連結）（JPX）",
+     "date": "2026-04-24",
+     "url": "https://www2.jpx.co.jp/disc/86040/081220260423509338_tse-acedussm-86040-20260424386040-ixbrl.htm"
+    },
+    {
+     "title": "LIMO＆ファイナンス「野村ホールディングス（8604）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "date": "2026-12-24",
+     "url": "https://finance.limo.media/stocks/8604/financials"
     }
-   ]
+   ],
+   "accounting": "米国基準（US GAAP）",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "47,584.9億円",
+    "netIncome": "3,621.3億円",
+    "equityRatio": "5.9%",
+    "operatingCF": "-8,429.6億円"
+   },
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 41572.9,
+     "netIncome": 1658.6,
+     "equityRatio": 6.1,
+     "operatingCF": 1326.4
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 47367.4,
+     "netIncome": 3407.4,
+     "equityRatio": 6.1,
+     "operatingCF": -6786.1
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 47584.9,
+     "netIncome": 3621.3,
+     "equityRatio": 5.9,
+     "operatingCF": -8429.6
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-24確認。数値は出典の百万円表示を億円に換算（小数第1位）。revenueは収益合計（金融費用控除前）。営業利益は定義されないため省略。equityRatioは株主資本比率。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "8630",
    "name": "ＳＯＭＰＯホールディングス",
    "code": "8630",
    "group": "保険",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「保険」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "損害保険ジャパンを中核に、国内損保・海外保険・国内生保を展開。2025年3月期からIFRSを適用し、revenueは保険収益。",
+   "commentary": "保険収益は4兆0,648億円→5兆0,655億円→5兆3,729億円と増え、2026年3月期は保険サービス損益と金融損益の改善で税引前利益8,432億円、純利益6,401億円と前期（2,431億円）から大きく回復した。営業CFも4,731億円→7,064億円へ増加し、親会社所有者帰属持分比率は19.2%→27.8%へ上昇している（IFRS移行の影響を含む）。",
+   "nextCheck": "国内損保・海外保険それぞれの保険サービス損益の持続性と、自然災害・市場変動の影響。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "title": "ＳＯＭＰＯホールディングス 2026年3月期 決算短信（英文版、会社IR）",
+     "date": "2026-05-20",
+     "url": "https://www.sompo-hd.com/-/media/hd/en/files/doc/pdf/e_news2026/e_20260520_1.pdf?la=ja-JP"
+    },
+    {
+     "title": "LIMO＆ファイナンス「SOMPOホールディングス（8630）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "date": "2026-12-24",
+     "url": "https://finance.limo.media/stocks/8630/financials"
+    },
+    {
+     "title": "StockAnalysis.com「Sompo Holdings (TYO:8630) Income Statement」（2024年3月期保険収益の集計）",
+     "date": "2026-12-24",
+     "url": "https://Stockanalysis.com/quote/tyo/8630/financials/income-statement/"
     }
-   ]
+   ],
+   "accounting": "IFRS（2025年3月期から適用）",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "53,729.2億円",
+    "netIncome": "6,400.9億円",
+    "equityRatio": "27.8%",
+    "operatingCF": "7,064.2億円"
+   },
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 40648.0,
+     "netIncome": 4160.5,
+     "equityRatio": 19.2,
+     "operatingCF": 4731.4
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 50655.2,
+     "netIncome": 2431.3,
+     "equityRatio": 26.5,
+     "operatingCF": 5730.1
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 53729.2,
+     "netIncome": 6400.9,
+     "equityRatio": 27.8,
+     "operatingCF": 7064.2
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-24確認。数値は出典の百万円表示を億円に換算（小数第1位）。revenueはIFRSの保険収益。2024年3月期はIFRS移行に伴う遡及修正後の集計値。営業利益は定義されないため省略し、税引前利益を解説に記載。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "8725",
@@ -3562,17 +3786,56 @@
    "name": "第一ライフグループ",
    "code": "8750",
    "group": "保険",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「保険」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "第一生命を中核とする生命保険グループ（2026年4月に第一生命ホールディングスから商号変更）。revenueは経常収益。",
+   "commentary": "経常収益は11兆0,282億円→9兆8,766億円→11兆3,083億円と振れが大きく、2026年3月期は増収に戻ったが経常利益は7,537億円とほぼ横ばい、純利益は4,366億円と小幅減益だった。営業CFは5,926億円→7,922億円へ回復し、自己資本比率は5.7%と生命保険業態特有の低水準である。",
+   "nextCheck": "海外生命保険事業の運用収益の変動と、経常収益に対する経常利益率（2026年3月期6.7%）の推移。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "title": "第一ライフグループ 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+     "date": "2026-05-15",
+     "url": "https://www2.jpx.co.jp/disc/87500/081220260513531579_tse-acedjpsm-87500-20260515387500-ixbrl.htm"
+    },
+    {
+     "title": "LIMO＆ファイナンス「第一ライフグループ（8750）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "date": "2026-12-24",
+     "url": "https://finance.limo.media/stocks/8750/financials"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "113,082.8億円",
+    "netIncome": "4,366.0億円",
+    "equityRatio": "5.7%",
+    "operatingCF": "7,921.6億円"
+   },
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 110281.7,
+     "netIncome": 3207.7,
+     "equityRatio": 5.9,
+     "operatingCF": 9973.8
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 98766.1,
+     "netIncome": 4584.1,
+     "equityRatio": 5.2,
+     "operatingCF": 5925.8
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 113082.8,
+     "netIncome": 4366.0,
+     "equityRatio": 5.7,
+     "operatingCF": 7921.6
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-24確認。数値は出典の百万円表示を億円に換算（小数第1位）。revenueは経常収益。営業利益は定義されないため省略し、経常利益を解説に記載。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "8795",
@@ -4978,17 +5241,64 @@
    "name": "ブリヂストン",
    "code": "5108",
    "group": "ゴム",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「ゴム」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "世界最大級のタイヤメーカー。乗用車・トラックバス・鉱山車両向けタイヤとソリューション事業。",
+   "commentary": "売上収益は4兆3,138億円→4兆4,301億円→4兆4,295億円と横ばい、営業利益は4,818億円→4,433億円→3,812億円と減少したが、これは事業再構築費用等の調整項目（2025年12月期1,125億円）を含んだ数字で、調整後営業利益は4,937億円と微増だった。純利益は3,273億円へ回復し、営業CF6,604億円、親会社所有者帰属持分比率63.7%と財務は厚い。",
+   "nextCheck": "調整項目（再構築費用）の規模の縮小と、調整後営業利益率（2025年12月期11.1%）の推移。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "title": "ブリヂストン 2025年12月期 決算短信〔IFRS〕（連結）（JPX）",
+     "date": "2026-02-16",
+     "url": "https://www2.jpx.co.jp/disc/51080/081220260216562578_tse-acedifsm-51080-20260216351080-ixbrl.htm"
+    },
+    {
+     "title": "LIMO＆ファイナンス「ブリヂストン（5108）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "date": "2026-12-24",
+     "url": "https://finance.limo.media/stocks/5108/financials"
     }
-   ]
+   ],
+   "accounting": "IFRS",
+   "fiscalYearEnd": "12月期",
+   "latestPeriod": "2025年12月期",
+   "metrics": {
+    "revenue": "44,294.5億円",
+    "operatingProfit": "3,812.4億円",
+    "operatingMargin": "8.6%",
+    "netIncome": "3,272.6億円",
+    "equityRatio": "63.7%",
+    "operatingCF": "6,604.4億円"
+   },
+   "history": [
+    {
+     "period": "2023年12月期",
+     "revenue": 43138.0,
+     "operatingProfit": 4817.8,
+     "operatingMargin": 11.2,
+     "netIncome": 3313.1,
+     "equityRatio": 61.8,
+     "operatingCF": 6614.3
+    },
+    {
+     "period": "2024年12月期",
+     "revenue": 44301.0,
+     "operatingProfit": 4433.2,
+     "operatingMargin": 10.0,
+     "netIncome": 2849.9,
+     "equityRatio": 65.2,
+     "operatingCF": 5488.4
+    },
+    {
+     "period": "2025年12月期",
+     "revenue": 44294.5,
+     "operatingProfit": 3812.4,
+     "operatingMargin": 8.6,
+     "netIncome": 3272.6,
+     "equityRatio": 63.7,
+     "operatingCF": 6604.4
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-24確認。数値は出典の百万円表示を億円に換算（小数第1位）。netIncomeは非継続事業を含む親会社所有者帰属当期利益（継続事業のみでは2025年12月期3,171億円）。equityRatioは親会社所有者帰属持分比率。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "5201",
@@ -5097,17 +5407,64 @@
    "name": "日本製鉄",
    "code": "5401",
    "group": "鉄鋼",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「鉄鋼」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "国内最大の鉄鋼メーカー。2026年3月期は大型投資に伴い総資産が前期比+34%へ拡大した。",
+   "commentary": "売上収益は8兆8,681億円→8兆6,955億円→10兆0,632億円と2026年3月期に大きく増えたが、営業利益は7,787億円→5,480億円→2,429億円と減少が続き、事業再編損2,712億円の計上もあって純利益は172億円まで落ち込んだ。営業CFは7,169億円とプラスを維持したが投資CFは△2兆8,372億円と巨額で、親会社所有者帰属持分比率は49.2%→37.7%へ低下した。",
+   "nextCheck": "大型投資先の収益貢献と事業再編損の収束、有利子負債と持分比率の回復ペース。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "title": "日本製鉄 2026年3月期 決算短信〔IFRS〕（連結）（JPX）",
+     "date": "2026-05-13",
+     "url": "https://www2.jpx.co.jp/disc/54010/081220260512525680_tse-acedifsm-54010-20260513354010-ixbrl.htm"
+    },
+    {
+     "title": "LIMO＆ファイナンス「日本製鉄（5401）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "date": "2026-12-24",
+     "url": "https://finance.limo.media/stocks/5401/financials"
     }
-   ]
+   ],
+   "accounting": "IFRS",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "100,632.2億円",
+    "operatingProfit": "2,429.0億円",
+    "operatingMargin": "2.4%",
+    "netIncome": "171.6億円",
+    "equityRatio": "37.7%",
+    "operatingCF": "7,169.4億円"
+   },
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 88681.0,
+     "operatingProfit": 7786.6,
+     "operatingMargin": 8.8,
+     "netIncome": 5493.7,
+     "equityRatio": 44.6,
+     "operatingCF": 10101.6
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 86955.3,
+     "operatingProfit": 5479.6,
+     "operatingMargin": 6.3,
+     "netIncome": 3502.3,
+     "equityRatio": 49.2,
+     "operatingCF": 9785.9
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 100632.2,
+     "operatingProfit": 2429.0,
+     "operatingMargin": 2.4,
+     "netIncome": 171.6,
+     "equityRatio": 37.7,
+     "operatingCF": 7169.4
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-24確認。数値は出典の百万円表示を億円に換算（小数第1位）。会社開示の事業利益は2026年3月期5,141億円（営業利益は事業再編損控除後）。equityRatioは親会社所有者帰属持分比率。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "5406",
@@ -5556,17 +5913,64 @@
    "name": "小松製作所",
    "code": "6301",
    "group": "機械",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「機械」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "建設機械・鉱山機械の大手（コマツ）。リテールファイナンスと産業機械他を併せ持つ。",
+   "commentary": "売上高は3兆8,651億円→4兆1,044億円→4兆1,328億円と増収が続いたが、2026年3月期は販売量減少とコスト増で営業利益5,673億円（営業利益率13.7%）と減益に転じ、純利益も3,764億円へ減少した。営業CFは4,490億円と純利益を上回り、株主資本比率は54.7%を維持している。",
+   "nextCheck": "建設機械・車両部門の販売量と価格改善のバランス、営業利益率の回復可否。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "title": "小松製作所 2026年3月期 決算短信〔米国基準〕（連結）",
+     "date": "2026-04-28",
+     "url": "https://kabutec.jp/pdf/202604/140120260428513240.pdf"
+    },
+    {
+     "title": "LIMO＆ファイナンス「小松製作所（6301）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "date": "2026-12-24",
+     "url": "https://finance.limo.media/stocks/6301/financials"
     }
-   ]
+   ],
+   "accounting": "米国基準（US GAAP）",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "41,327.5億円",
+    "operatingProfit": "5,673.2億円",
+    "operatingMargin": "13.7%",
+    "netIncome": "3,763.9億円",
+    "equityRatio": "54.7%",
+    "operatingCF": "4,489.6億円"
+   },
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 38651.2,
+     "operatingProfit": 6071.9,
+     "operatingMargin": 15.7,
+     "netIncome": 3934.3,
+     "equityRatio": 53.8,
+     "operatingCF": 4347.8
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 41043.9,
+     "operatingProfit": 6571.2,
+     "operatingMargin": 16.0,
+     "netIncome": 4396.1,
+     "equityRatio": 55.0,
+     "operatingCF": 5171.7
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 41327.5,
+     "operatingProfit": 5673.2,
+     "operatingMargin": 13.7,
+     "netIncome": 3763.9,
+     "equityRatio": 54.7,
+     "operatingCF": 4489.6
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-24確認。数値は出典の百万円表示を億円に換算（小数第1位）。equityRatioは株主資本比率。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "6302",
@@ -5607,17 +6011,64 @@
    "name": "クボタ",
    "code": "6326",
    "group": "機械",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「機械」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "農業機械・建設機械と水・環境インフラ事業。北米向け農機・建機の比率が高い。",
+   "commentary": "売上高は3兆0,207億円→3兆0,163億円→3兆0,189億円と3兆円台で横ばい、営業利益は3,288億円→3,156億円→2,655億円と減少し営業利益率は8.8%まで低下、純利益も1,867億円へ減った（米国関税影響やコスト増が要因として報じられている）。一方で営業CFは△173億円→3,279億円へ大きく改善し、親会社所有者帰属持分比率は42.3%へ上昇した。",
+   "nextCheck": "関税・コスト要因の利益率への影響の持続性と、営業CF改善の定着。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "title": "クボタ 2025年12月期 決算短信〔IFRS〕（連結）（JPX）",
+     "date": "2026-02-12",
+     "url": "https://www2.jpx.co.jp/disc/63260/081220260210554483_tse-acedifsm-63260-20260212363260-ixbrl.htm"
+    },
+    {
+     "title": "LIMO＆ファイナンス「クボタ（6326）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "date": "2026-12-24",
+     "url": "https://finance.limo.media/stocks/6326/financials"
     }
-   ]
+   ],
+   "accounting": "IFRS",
+   "fiscalYearEnd": "12月期",
+   "latestPeriod": "2025年12月期",
+   "metrics": {
+    "revenue": "30,188.9億円",
+    "operatingProfit": "2,654.7億円",
+    "operatingMargin": "8.8%",
+    "netIncome": "1,866.9億円",
+    "equityRatio": "42.3%",
+    "operatingCF": "3,279.0億円"
+   },
+   "history": [
+    {
+     "period": "2023年12月期",
+     "revenue": 30207.1,
+     "operatingProfit": 3288.3,
+     "operatingMargin": 10.9,
+     "netIncome": 2384.6,
+     "equityRatio": 40.6,
+     "operatingCF": -172.7
+    },
+    {
+     "period": "2024年12月期",
+     "revenue": 30162.8,
+     "operatingProfit": 3156.4,
+     "operatingMargin": 10.5,
+     "netIncome": 2304.4,
+     "equityRatio": 41.2,
+     "operatingCF": 2820.8
+    },
+    {
+     "period": "2025年12月期",
+     "revenue": 30188.9,
+     "operatingProfit": 2654.7,
+     "operatingMargin": 8.8,
+     "netIncome": 1866.9,
+     "equityRatio": 42.3,
+     "operatingCF": 3279.0
+    }
+   ],
+   "historyUnit": "億円",
+   "dataNote": "2026-12-24確認。数値は出典の百万円表示を億円に換算（小数第1位）。equityRatioは親会社所有者帰属持分比率。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。"
   },
   {
    "id": "6361",
