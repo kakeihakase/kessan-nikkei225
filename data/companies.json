@@ -2257,119 +2257,453 @@
    "name": "イビデン",
    "code": "4062",
    "group": "電気機器",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「電気機器」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "ICパッケージ基板を中心とする電子事業と、セラミック事業等を手がける電子部品・素材メーカー。",
+   "commentary": "売上高は3,705.1億円→3,694.4億円→4,162.0億円、営業利益は475.7億円→476.2億円→620.3億円と2026年3月期に増収増益へ転じ、営業利益率は12.8%→12.9%→14.9%へ上昇した。理由は、生成AI用サーバー向け受注が堅調で汎用サーバー向け高機能ICパッケージ基板も回復した電子事業（売上高2,433.2億円、前期比+23.4%、営業利益452.5億円、同+68.5%）の伸びで、純利益637.1億円には投資有価証券売却益494.5億円の計上も寄与した。背景としてAIサーバー投資の拡大が基板需要を押し上げる一方、営業CFは1,452.3億円→1,188.9億円→1,064.1億円と減少傾向にあり、自己資本比率は43.8%→45.3%→57.3%へ上昇した。次に見る点は、電子事業の増収と利益率の持続性、および特別損益を除いた本業利益の推移である。",
+   "nextCheck": "電子事業の受注・売上と営業利益率の持続性、投資有価証券売却益など特別損益を除いた利益水準、営業CFの回復可否。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-11",
+     "title": "イビデン 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/40620/081220260505517290_tse-acedjpsm-40620-20260511340620-ixbrl.htm"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "LIMO＆ファイナンス「イビデン（4062）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "url": "https://finance.limo.media/stocks/4062/financials"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "dataNote": "2026-12-25確認。数値は出典の百万円表示を億円に換算（小数第1位）。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 43.8,
+     "netIncome": 314.9,
+     "operatingCF": 1452.3,
+     "operatingMargin": 12.8,
+     "operatingProfit": 475.7,
+     "period": "2024年3月期",
+     "revenue": 3705.1
+    },
+    {
+     "equityRatio": 45.3,
+     "netIncome": 337.0,
+     "operatingCF": 1188.9,
+     "operatingMargin": 12.9,
+     "operatingProfit": 476.2,
+     "period": "2025年3月期",
+     "revenue": 3694.4
+    },
+    {
+     "equityRatio": 57.3,
+     "netIncome": 637.1,
+     "operatingCF": 1064.1,
+     "operatingMargin": 14.9,
+     "operatingProfit": 620.3,
+     "period": "2026年3月期",
+     "revenue": 4162.0
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "57.3%",
+    "netIncome": "637.1億円",
+    "operatingCF": "1,064.1億円",
+    "operatingMargin": "14.9%",
+    "operatingProfit": "620.3億円",
+    "revenue": "4,162.0億円"
+   }
   },
   {
    "id": "6479",
    "name": "ミネベアミツミ",
    "code": "6479",
    "group": "電気機器",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「電気機器」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "ボールベアリングを中核に、モーター、半導体・電子部品、車載アクセス製品等を展開する精密部品メーカー。",
+   "commentary": "売上高は1兆4,021.3億円→1兆5,227.0億円→1兆6,643.9億円、営業利益は735.4億円→944.8億円→1,039.8億円と3期連続で増え、営業利益率は5.2%→6.2%→6.2%だった。理由は、半導体・電子部品事業で機構部品の販売が増えたことや、精密技術事業・モーター等の増収で、2025年10月に取得したミネベアリニアモーションの損益も含まれる。純利益は540.4億円→594.6億円→990.3億円と大きく増えたが、税引前利益には保有金融資産の公正価値評価益が含まれる。背景としてデータセンターや航空機向け等の需要が支える一方、営業CFは1,017.6億円→1,336.7億円→948.5億円と2026年3月期に減少し、親会社所有者帰属持分比率は49.5%だった。次に見る点は、評価益を除いた利益水準と営業CFの回復である。",
+   "nextCheck": "金融資産評価益を除いた当期利益の推移、営業利益率6.2%の改善可否、営業CFと投資支出のバランス。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-12",
+     "title": "ミネベアミツミ 2026年3月期 決算短信〔IFRS〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/64790/081220260512523965_tse-acedifsm-64790-20260512364790-ixbrl.htm"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "LIMO＆ファイナンス「ミネベアミツミ（6479）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "url": "https://finance.limo.media/stocks/6479/financials"
     }
-   ]
+   ],
+   "accounting": "IFRS",
+   "dataNote": "2026-12-25確認。数値は出典の百万円表示を億円に換算（小数第1位）。equityRatioは親会社所有者帰属持分比率。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 49.7,
+     "netIncome": 540.4,
+     "operatingCF": 1017.6,
+     "operatingMargin": 5.2,
+     "operatingProfit": 735.4,
+     "period": "2024年3月期",
+     "revenue": 14021.3
+    },
+    {
+     "equityRatio": 46.9,
+     "netIncome": 594.6,
+     "operatingCF": 1336.7,
+     "operatingMargin": 6.2,
+     "operatingProfit": 944.8,
+     "period": "2025年3月期",
+     "revenue": 15227.0
+    },
+    {
+     "equityRatio": 49.5,
+     "netIncome": 990.3,
+     "operatingCF": 948.5,
+     "operatingMargin": 6.2,
+     "operatingProfit": 1039.8,
+     "period": "2026年3月期",
+     "revenue": 16643.9
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "49.5%",
+    "netIncome": "990.3億円",
+    "operatingCF": "948.5億円",
+    "operatingMargin": "6.2%",
+    "operatingProfit": "1,039.8億円",
+    "revenue": "16,643.9億円"
+   }
   },
   {
    "id": "6504",
    "name": "富士電機",
    "code": "6504",
    "group": "電気機器",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「電気機器」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "エネルギー、インダストリー、半導体、食品流通の各事業を展開する総合電機メーカー。パワー半導体とプラント・システムが柱。",
+   "commentary": "売上高は1兆1,032.1億円→1兆1,234.1億円→1兆2,276.0億円、営業利益は1,060.7億円→1,176.5億円→1,366.2億円と増収増益が続き、営業利益率は9.6%→10.5%→11.1%へ上昇、純利益も753.5億円→922.4億円→980.3億円へ増えた。理由は、エネルギーのエネルギーマネジメント・施設・電源システム分野やインダストリーのITソリューション分野が牽引し、人件費増や原材料高、半導体の電装分野の需要減を吸収したことである。背景にはGX投資や生成AI・デジタル活用に伴う電力・データセンター等の設備投資の堅調さがあり、営業CFは848.6億円→1,449.2億円→1,235.6億円、自己資本比率は47.4%→52.7%→56.9%へ上昇した。次に見る点は、半導体事業の利益回復とエネルギー事業の伸びの持続性である。",
+   "nextCheck": "半導体（電装・産業）事業の営業利益の回復、エネルギー・インダストリー事業の受注と利益率、原材料価格の影響。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-04-28",
+     "title": "富士電機 2026年3月期 決算短信〔日本基準〕（連結）添付資料（会社IR）",
+     "url": "https://www.fujielectric.co.jp/common-resource/ir/data/2025q4_2.pdf"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "LIMO＆ファイナンス「富士電機（6504）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "url": "https://finance.limo.media/stocks/6504/financials"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "dataNote": "2026-12-25確認。数値は出典の百万円表示を億円に換算（小数第1位）。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 47.4,
+     "netIncome": 753.5,
+     "operatingCF": 848.6,
+     "operatingMargin": 9.6,
+     "operatingProfit": 1060.7,
+     "period": "2024年3月期",
+     "revenue": 11032.1
+    },
+    {
+     "equityRatio": 52.7,
+     "netIncome": 922.4,
+     "operatingCF": 1449.2,
+     "operatingMargin": 10.5,
+     "operatingProfit": 1176.5,
+     "period": "2025年3月期",
+     "revenue": 11234.1
+    },
+    {
+     "equityRatio": 56.9,
+     "netIncome": 980.3,
+     "operatingCF": 1235.6,
+     "operatingMargin": 11.1,
+     "operatingProfit": 1366.2,
+     "period": "2026年3月期",
+     "revenue": 12276.0
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "56.9%",
+    "netIncome": "980.3億円",
+    "operatingCF": "1,235.6億円",
+    "operatingMargin": "11.1%",
+    "operatingProfit": "1,366.2億円",
+    "revenue": "12,276.0億円"
+   }
   },
   {
    "id": "6506",
    "name": "安川電機",
    "code": "6506",
    "group": "電気機器",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「電気機器」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "ACサーボモータ・インバータ等のモーションコントロールと産業用ロボットを柱とするメカトロニクスメーカー。",
+   "commentary": "売上収益は5,756.6億円→5,376.8億円→5,421.2億円と2026年2月期に小幅増収へ転じたが、営業利益は662.3億円→501.6億円→473.1億円と減少が続き、営業利益率は11.5%→9.3%→8.7%へ低下した。理由は、売上増による付加価値の増加を為替影響と間接費の増加が上回ったことで、純利益352.4億円の大幅減は、前期に計上した関連会社株式の譲渡益・再評価益の反動が大きい。背景として半導体・電子部品市場は後半に回復した一方、自動車向け設備投資は日本・米州・欧州で軟調で、営業CFは546.2億円→565.1億円→521.7億円、親会社所有者帰属持分比率は59.5%と厚い。次に見る点は、受注回復が営業利益率の改善につながるかどうかである。",
+   "nextCheck": "半導体・電子部品向け需要の回復と自動車向け投資の動向、為替・間接費の影響、営業利益率の反転可否。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-04-10",
+     "title": "安川電機 2026年2月期 決算短信〔IFRS〕（連結）",
+     "url": "https://minkabu.jp/news/media_content/2474697.pdf"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "LIMO＆ファイナンス「安川電機（6506）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "url": "https://finance.limo.media/stocks/6506/financials"
     }
-   ]
+   ],
+   "accounting": "IFRS",
+   "dataNote": "2026-12-25確認。数値は出典の百万円表示を億円に換算（小数第1位）。revenueは売上収益、equityRatioは親会社所有者帰属持分比率。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。",
+   "fiscalYearEnd": "2月期",
+   "history": [
+    {
+     "equityRatio": 56.9,
+     "netIncome": 506.9,
+     "operatingCF": 546.2,
+     "operatingMargin": 11.5,
+     "operatingProfit": 662.3,
+     "period": "2024年2月期",
+     "revenue": 5756.6
+    },
+    {
+     "equityRatio": 58.0,
+     "netIncome": 569.9,
+     "operatingCF": 565.1,
+     "operatingMargin": 9.3,
+     "operatingProfit": 501.6,
+     "period": "2025年2月期",
+     "revenue": 5376.8
+    },
+    {
+     "equityRatio": 59.5,
+     "netIncome": 352.4,
+     "operatingCF": 521.7,
+     "operatingMargin": 8.7,
+     "operatingProfit": 473.1,
+     "period": "2026年2月期",
+     "revenue": 5421.2
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年2月期",
+   "metrics": {
+    "equityRatio": "59.5%",
+    "netIncome": "352.4億円",
+    "operatingCF": "521.7億円",
+    "operatingMargin": "8.7%",
+    "operatingProfit": "473.1億円",
+    "revenue": "5,421.2億円"
+   }
   },
   {
    "id": "6525",
    "name": "ＫＯＫＵＳＡＩ ＥＬＥＣＴＲＩＣ",
    "code": "6525",
    "group": "電気機器",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「電気機器」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "半導体製造工程の成膜・熱処理装置を主力とする半導体製造装置メーカー。装置販売とサービス（保守・改造等）の両輪。",
+   "commentary": "売上収益は1,808.4億円→2,389.3億円→2,350.8億円、営業利益は307.5億円→513.2億円→418.4億円と2026年3月期は減収減益となり、営業利益率は17.0%→21.5%→17.8%へ低下、純利益も223.7億円→360.0億円→301.0億円へ減った。理由は、NAND向け装置販売やDRAM向けアップグレード改造が伸びた一方、前期に活発だった中国でのDRAM向け設備投資が落ち着き、工場稼働率の低下や製品構成の変化、研究開発等の先行投資が利益を圧迫したことである。背景として半導体設備投資の地域・用途別の波の影響を受けやすく、営業CFは29.4億円→384.8億円→488.0億円と改善し、親会社所有者帰属持分比率は49.9%→57.4%→61.0%へ上昇した。次に見る点は、装置販売の回復と営業利益率の戻りである。",
+   "nextCheck": "中国・DRAM/NAND向け設備投資の動向、装置とサービスの売上構成、工場稼働率と営業利益率の回復可否。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-13",
+     "title": "ＫＯＫＵＳＡＩ ＥＬＥＣＴＲＩＣ 2026年3月期 決算短信〔IFRS〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/65250/081220260512526541_tse-acedifsm-65250-20260513365250-ixbrl.htm"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "LIMO＆ファイナンス「KOKUSAI ELECTRIC（6525）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "url": "https://finance.limo.media/stocks/6525/financials"
     }
-   ]
+   ],
+   "accounting": "IFRS",
+   "dataNote": "2026-12-25確認。数値は出典の百万円表示を億円に換算（小数第1位）。revenueは売上収益、equityRatioは親会社所有者帰属持分比率。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 49.9,
+     "netIncome": 223.7,
+     "operatingCF": 29.4,
+     "operatingMargin": 17.0,
+     "operatingProfit": 307.5,
+     "period": "2024年3月期",
+     "revenue": 1808.4
+    },
+    {
+     "equityRatio": 57.4,
+     "netIncome": 360.0,
+     "operatingCF": 384.8,
+     "operatingMargin": 21.5,
+     "operatingProfit": 513.2,
+     "period": "2025年3月期",
+     "revenue": 2389.3
+    },
+    {
+     "equityRatio": 61.0,
+     "netIncome": 301.0,
+     "operatingCF": 488.0,
+     "operatingMargin": 17.8,
+     "operatingProfit": 418.4,
+     "period": "2026年3月期",
+     "revenue": 2350.8
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "61.0%",
+    "netIncome": "301.0億円",
+    "operatingCF": "488.0億円",
+    "operatingMargin": "17.8%",
+    "operatingProfit": "418.4億円",
+    "revenue": "2,350.8億円"
+   }
   },
   {
    "id": "6526",
    "name": "ソシオネクスト",
    "code": "6526",
    "group": "電気機器",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「電気機器」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "車載・データセンター・通信機器向け等のカスタムSoCを設計・開発し、量産品売上と設計開発費（NRE売上）で収益を得るファブレス半導体企業。",
+   "commentary": "売上高は2,212.5億円→1,885.4億円→2,008.3億円と2026年3月期に増収へ戻ったが、営業利益は355.1億円→250.0億円→123.5億円、営業利益率は16.1%→13.3%→6.2%と低下が続き、純利益も87.3億円まで減った。理由は製品構成の変化等による製品粗利率の低下で、中国車載向け新規量産品や一部産業機器向けの販売増が量を支えた一方、利益率の回復には至らなかった。営業CFも528.8億円→318.7億円→76.9億円へ細ったが、自己資本比率は79.4%と財務の厚みは大きい。次に見る点は、北米車載・データセンター向け新規量産品の立ち上がりと製品粗利率の底打ちである。",
+   "nextCheck": "新規量産品（北米車載・データセンター向け）の売上拡大と、製品粗利率・営業CFの回復。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-04-28",
+     "title": "ソシオネクスト 2026年3月期 決算短信〔日本基準〕（連結）",
+     "url": "https://japanir.jp/wp-content/uploads/2026/04/6526-20260428-02.pdf"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "LIMO＆ファイナンス「ソシオネクスト（6526）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "url": "https://finance.limo.media/stocks/6526/financials"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "dataNote": "2026-12-25確認。数値は出典の百万円表示を億円に換算（小数第1位、四捨五入）。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 70.1,
+     "netIncome": 261.3,
+     "operatingCF": 528.8,
+     "operatingMargin": 16.1,
+     "operatingProfit": 355.1,
+     "period": "2024年3月期",
+     "revenue": 2212.5
+    },
+    {
+     "equityRatio": 80.5,
+     "netIncome": 196.0,
+     "operatingCF": 318.7,
+     "operatingMargin": 13.3,
+     "operatingProfit": 250.0,
+     "period": "2025年3月期",
+     "revenue": 1885.4
+    },
+    {
+     "equityRatio": 79.4,
+     "netIncome": 87.3,
+     "operatingCF": 76.9,
+     "operatingMargin": 6.2,
+     "operatingProfit": 123.5,
+     "period": "2026年3月期",
+     "revenue": 2008.3
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "79.4%",
+    "netIncome": "87.3億円",
+    "operatingCF": "76.9億円",
+    "operatingMargin": "6.2%",
+    "operatingProfit": "123.5億円",
+    "revenue": "2,008.3億円"
+   }
   },
   {
    "id": "6645",
    "name": "オムロン",
    "code": "6645",
    "group": "電気機器",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「電気機器」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "制御機器（IAB）を主力に、ヘルスケア、社会システム、データソリューション等を展開。電子部品事業（DMB）は売却に向け非継続事業に分類された。",
+   "commentary": "売上高は8,187.6億円→7,153.8億円→7,673.5億円、営業利益は343.4億円→534.5億円→599.4億円、純利益は81.1億円→162.7億円→284.9億円と、2026年3月期は増収増益となった。ただし2025年3月期以降は電子部品事業を除く継続事業ベースへの組み替えを含むため、2024年3月期との単純比較には注意が要る。生成AI関連需要を追い風に主力の制御機器事業が再成長し、営業利益率は7.8%、営業CFは609.2億円、株主資本比率は55.1%だった。次に見る点は、IFRS移行後の数値の連続性と制御機器事業の成長持続である。",
+   "nextCheck": "制御機器事業の売上・営業利益の伸びの持続性と、IFRS適用後の遡及修正値との比較。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-13",
+     "title": "オムロン 2026年3月期 決算短信〔米国基準〕（連結）",
+     "url": "https://monex-open-disclose.ifis.co.jp/65b/140120260513529706.pdf"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "LIMO＆ファイナンス「オムロン（6645）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "url": "https://finance.limo.media/stocks/6645/financials"
+    },
+    {
+     "date": "2026-05-14",
+     "title": "MONOist「オムロンの制御機器事業が「再成長」に転換」（2026年3月期決算報道）",
+     "url": "https://monoist.itmedia.co.jp/mn/articles/2605/14/news061.html"
     }
-   ]
+   ],
+   "accounting": "米国基準（US GAAP。2027年3月期からIFRS適用）",
+   "dataNote": "2026-12-25確認。数値は出典の百万円表示を億円に換算（小数第1位、四捨五入）。equityRatioは株主資本比率。2025年3月期以降の売上高・営業利益は電子部品事業（DMB）を非継続事業として除いた継続事業ベースで、2024年3月期は組み替え前の公表値のため単純比較できない。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 58.1,
+     "netIncome": 81.1,
+     "operatingCF": 448.8,
+     "operatingMargin": 4.2,
+     "operatingProfit": 343.4,
+     "period": "2024年3月期",
+     "revenue": 8187.6
+    },
+    {
+     "equityRatio": 56.7,
+     "netIncome": 162.7,
+     "operatingCF": 557.8,
+     "operatingMargin": 7.5,
+     "operatingProfit": 534.5,
+     "period": "2025年3月期",
+     "revenue": 7153.8
+    },
+    {
+     "equityRatio": 55.1,
+     "netIncome": 284.9,
+     "operatingCF": 609.2,
+     "operatingMargin": 7.8,
+     "operatingProfit": 599.4,
+     "period": "2026年3月期",
+     "revenue": 7673.5
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "55.1%",
+    "netIncome": "284.9億円",
+    "operatingCF": "609.2億円",
+    "operatingMargin": "7.8%",
+    "operatingProfit": "599.4億円",
+    "revenue": "7,673.5億円"
+   }
   },
   {
    "id": "6702",
@@ -2504,34 +2838,128 @@
    "name": "セイコーエプソン",
    "code": "6724",
    "group": "電気機器",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「電気機器」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "プリンティングソリューションズを中核に、ビジュアルコミュニケーション（プロジェクター等）、マニュファクチャリング関連・ウエアラブルを展開する精密電機メーカー。",
+   "commentary": "売上収益は13,140.0億円→13,629.4億円→14,132.5億円と増収が続いたが、営業利益は575.3億円→751.1億円→495.6億円と2026年3月期に減益となり、営業利益率は3.5%、純利益は182.0億円まで落ち込んだ。事業利益は837.9億円と小幅減にとどまっており、減益の主因は連結子会社Fieryののれん一部減損などその他の営業費用の計上である。営業CFは1,123.7億円と純利益を大きく上回り、親会社所有者帰属持分比率は55.6%を維持した。次に見る点は、減損の一過性確認とプリンティング事業の利益率回復である。",
+   "nextCheck": "その他の営業費用（減損等）の収束と、事業利益率・営業利益率の回復ペース。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-01",
+     "title": "セイコーエプソン 2026年3月期 決算短信〔IFRS〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/67240/081220260429514136_tse-acedifsm-67240-20260501367240-ixbrl.htm"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "LIMO＆ファイナンス「セイコーエプソン（6724）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "url": "https://finance.limo.media/stocks/6724/financials"
     }
-   ]
+   ],
+   "accounting": "IFRS",
+   "dataNote": "2026-12-25確認。数値は出典の百万円表示を億円に換算（小数第1位、四捨五入）。revenueは売上収益、equityRatioは親会社所有者帰属持分比率。会社開示の事業利益は2026年3月期837.9億円。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 57.4,
+     "netIncome": 526.2,
+     "operatingCF": 1655.7,
+     "operatingMargin": 4.4,
+     "operatingProfit": 575.3,
+     "period": "2024年3月期",
+     "revenue": 13140.0
+    },
+    {
+     "equityRatio": 55.2,
+     "netIncome": 551.8,
+     "operatingCF": 1380.8,
+     "operatingMargin": 5.5,
+     "operatingProfit": 751.1,
+     "period": "2025年3月期",
+     "revenue": 13629.4
+    },
+    {
+     "equityRatio": 55.6,
+     "netIncome": 182.0,
+     "operatingCF": 1123.7,
+     "operatingMargin": 3.5,
+     "operatingProfit": 495.6,
+     "period": "2026年3月期",
+     "revenue": 14132.5
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "55.6%",
+    "netIncome": "182.0億円",
+    "operatingCF": "1,123.7億円",
+    "operatingMargin": "3.5%",
+    "operatingProfit": "495.6億円",
+    "revenue": "14,132.5億円"
+   }
   },
   {
    "id": "6753",
    "name": "シャープ",
    "code": "6753",
    "group": "電気機器",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「電気機器」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "スマートライフ（家電・テレビ等）、スマートワークプレイス（パソコン・複合機・スマートフォン等）、ディスプレイデバイスの3事業を展開する電機メーカー。",
+   "commentary": "売上高は23,219.2億円→21,601.5億円→18,928.1億円と縮小が続く一方、営業利益は△203.4億円→273.4億円→485.7億円と黒字幅が拡大し、営業利益率は2.6%、純利益は474.3億円となった。家電分野で高価格帯製品への軸足移行により採算が改善し、液晶パネル事業縮小に伴うリストラ費用も減ったことが背景で、純利益には堺事業所の不動産売却益361.1億円も含まれる。ただし営業CFは△1.9億円とほぼゼロで、自己資本比率は19.6%まで回復したものの依然低水準である。次に見る点は、売上縮小下での営業利益の維持と営業CFのプラス転換である。",
+   "nextCheck": "ディスプレイデバイス事業の損益改善、営業CFのプラス転換、自己資本比率のさらなる回復。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-12",
+     "title": "シャープ 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/67530/081220260429514125_tse-acedjpsm-67530-20260512367530-ixbrl.htm"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "LIMO＆ファイナンス「シャープ（6753）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "url": "https://finance.limo.media/stocks/6753/financials"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "dataNote": "2026-12-25確認。数値は出典の百万円表示を億円に換算（小数第1位、四捨五入）。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 9.0,
+     "netIncome": -1499.8,
+     "operatingCF": 1245.0,
+     "operatingMargin": -0.9,
+     "operatingProfit": -203.4,
+     "period": "2024年3月期",
+     "revenue": 23219.2
+    },
+    {
+     "equityRatio": 10.5,
+     "netIncome": 361.0,
+     "operatingCF": -15.9,
+     "operatingMargin": 1.3,
+     "operatingProfit": 273.4,
+     "period": "2025年3月期",
+     "revenue": 21601.5
+    },
+    {
+     "equityRatio": 19.6,
+     "netIncome": 474.3,
+     "operatingCF": -1.9,
+     "operatingMargin": 2.6,
+     "operatingProfit": 485.7,
+     "period": "2026年3月期",
+     "revenue": 18928.1
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "19.6%",
+    "netIncome": "474.3億円",
+    "operatingCF": "-1.9億円",
+    "operatingMargin": "2.6%",
+    "operatingProfit": "485.7億円",
+    "revenue": "18,928.1億円"
+   }
   },
   {
    "id": "6762",
@@ -2607,17 +3035,64 @@
    "name": "アルプスアルパイン",
    "code": "6770",
    "group": "電気機器",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「電気機器」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "コンポーネント、センサー・コミュニケーション、モビリティ（車載情報・電装）の3事業を展開する電子部品・車載機器メーカー。",
+   "commentary": "売上高は9,640.9億円→9,904.1億円→10,194.6億円と1兆円台に乗り、営業利益は197.1億円→341.1億円→420.4億円、営業利益率は2.0%→3.4%→4.1%と改善が続いた。モビリティ事業やコンポーネント事業のモバイル・民生・車載向け製品の増加が増収増益の背景である。一方、純利益は△298.1億円→378.4億円→268.8億円と2026年3月期に減益となったが、これは前期の株式売却・事業譲渡による特別利益の反動による。営業CFは959.3億円と厚く、自己資本比率は57.1%まで上昇した。次に見る点は、営業利益率のさらなる改善とセンサー・コミュニケーション事業の赤字縮小である。",
+   "nextCheck": "営業利益率（2026年3月期4.1%）の改善継続と、センサー・コミュニケーション事業の損益。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-04-30",
+     "title": "アルプスアルパイン 2026年3月期 決算短信〔日本基準〕（連結）",
+     "url": "https://ssl4.eir-parts.net/doc/6770/tdnet/2797587/00.pdf"
+    },
+    {
+     "date": "2026-12-25",
+     "title": "LIMO＆ファイナンス「アルプスアルパイン（6770）の業績・財務」（EDINET有価証券報告書ベース集計）",
+     "url": "https://finance.limo.media/stocks/6770/financials"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "dataNote": "2026-12-25確認。数値は出典の百万円表示を億円に換算（小数第1位、四捨五入）。有価証券報告書ベースの集計を用いた部分があるため、一次資料（決算短信・有価証券報告書）との突合が望ましい。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 51.9,
+     "netIncome": -298.1,
+     "operatingCF": 891.7,
+     "operatingMargin": 2.0,
+     "operatingProfit": 197.1,
+     "period": "2024年3月期",
+     "revenue": 9640.9
+    },
+    {
+     "equityRatio": 55.9,
+     "netIncome": 378.4,
+     "operatingCF": 658.2,
+     "operatingMargin": 3.4,
+     "operatingProfit": 341.1,
+     "period": "2025年3月期",
+     "revenue": 9904.1
+    },
+    {
+     "equityRatio": 57.1,
+     "netIncome": 268.8,
+     "operatingCF": 959.3,
+     "operatingMargin": 4.1,
+     "operatingProfit": 420.4,
+     "period": "2026年3月期",
+     "revenue": 10194.6
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "57.1%",
+    "netIncome": "268.8億円",
+    "operatingCF": "959.3億円",
+    "operatingMargin": "4.1%",
+    "operatingProfit": "420.4億円",
+    "revenue": "10,194.6億円"
+   }
   },
   {
    "id": "6841",
