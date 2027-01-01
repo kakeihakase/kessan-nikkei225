@@ -9543,17 +9543,64 @@
    "name": "出光興産",
    "code": "5019",
    "group": "石油",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「石油」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "石油元売2位。 売上高8兆1,059億円。",
+   "commentary": "2026年3月期自己資本比率は親会社帰属持分ベース27.8%。富士石油連結化の影響に注意。 3期推移では売上高87,192億円→81,059億円、営業利益3,463億円→2,122億円（営業利益率2.6%）、自己資本比率27.8%、営業CF3,924億円。単年要因と構造要因を分けて確認する。",
+   "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
+     "title": "石油元売 売上高・業績比較（JCR・集計）",
      "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "url": "https://www.jcr.co.jp/download/8176a7099962074b710fbf0c122d694f7fc77691799bb1587f/2606_KR_%E7%9F%B3%E6%B2%B9%E5%85%83%E5%A3%B2.pdf"
+    },
+    {
+     "title": "株探 5019 業績・財務推移（集計）",
+     "date": "2026-12-21",
+     "url": "https://kabutan.jp/stock/finance?code=5019"
     }
-   ]
+   ],
+   "accounting": "—",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "81,059億円",
+    "operatingProfit": "2,122億円",
+    "operatingMargin": "2.6%",
+    "netIncome": "1,719億円",
+    "equityRatio": "27.8%",
+    "operatingCF": "3,924億円"
+   },
+   "peers": [],
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 87192,
+     "operatingProfit": 3463,
+     "operatingMargin": 4.0,
+     "netIncome": 2285,
+     "equityRatio": 35.9,
+     "operatingCF": 3774
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 91902,
+     "operatingProfit": 1622,
+     "operatingMargin": 1.8,
+     "netIncome": 1041,
+     "equityRatio": 36.0,
+     "operatingCF": 4767
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 81059,
+     "operatingProfit": 2122,
+     "operatingMargin": 2.6,
+     "netIncome": 1719,
+     "equityRatio": 27.8,
+     "operatingCF": 3924
+    }
+   ],
+   "historyUnit": "億円"
   },
   {
    "id": "5020",
@@ -10855,272 +10902,1023 @@
    "name": "フジクラ",
    "code": "5803",
    "group": "非鉄・金属",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「非鉄・金属」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "情報通信、エレクトロニクス、自動車、エネルギー、不動産の事業部門を持つ電線・光ファイバメーカー。決算期は3月期、会計基準は日本基準。netIncomeは親会社株主に帰属する当期純利益、equityRatioは自己資本比率。2026年4月1日付で1株を6株とする株式分割が行われた。",
+   "commentary": "売上高は7,997.6億円→9,793.8億円→11,823.6億円、営業利益は694.8億円→1,355.2億円→1,887.1億円（利益率16.0%）、純利益は1,571.6億円、自己資本比率は57.8%、営業CFは1,329.1億円だった。理由は、情報通信事業部門の売上高が6,530億円（前期比44.7%増）、営業利益が1,527億円（同65.7%増）と伸び、連結営業利益の8割超を占めたことにある。背景には生成AIの普及に伴うデータセンター向け光ケーブル需要の拡大があり、会社は2027年3月期について光ケーブル急増産に伴う一部原材料調達の懸念を保守的に見込むと説明している。次に見る点は情報通信部門の売上高・営業利益、原材料調達と増産投資、自己資本比率と営業CFである。分からないことは、データセンター向け需要の持続期間と原材料制約が利益に与える金額である。",
+   "nextCheck": "情報通信事業部門の売上高・営業利益、原材料調達の状況、設備投資額、自己資本比率と営業CF。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-14",
+     "title": "フジクラ 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/58030/081220260514532598_tse-acedjpsm-58030-20260514358030-ixbrl.htm"
+    },
+    {
+     "date": "2025-05-13",
+     "title": "フジクラ 2025年3月期 決算短信〔日本基準〕（連結）",
+     "url": "https://minkabu.jp/news/media_content/2279599.pdf"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "dataNote": "2027-01-01確認。数値は決算短信の百万円表示を億円に換算（÷100、小数第1位、四捨五入）、operatingMarginはoperatingProfit÷revenue×100で算出（小数第1位）。2026年3月期決算短信では期中における連結範囲の重要な変更は「無」、会計方針の変更は「無」。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 47.1,
+     "netIncome": 510.1,
+     "operatingCF": 944.4,
+     "operatingMargin": 8.7,
+     "operatingProfit": 694.8,
+     "period": "2024年3月期",
+     "revenue": 7997.6
+    },
+    {
+     "equityRatio": 49.1,
+     "netIncome": 911.2,
+     "operatingCF": 1159.1,
+     "operatingMargin": 13.8,
+     "operatingProfit": 1355.2,
+     "period": "2025年3月期",
+     "revenue": 9793.8
+    },
+    {
+     "equityRatio": 57.8,
+     "netIncome": 1571.6,
+     "operatingCF": 1329.1,
+     "operatingMargin": 16.0,
+     "operatingProfit": 1887.1,
+     "period": "2026年3月期",
+     "revenue": 11823.6
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "57.8%",
+    "netIncome": "1,571.6億円",
+    "operatingCF": "1,329.1億円",
+    "operatingMargin": "16.0%",
+    "operatingProfit": "1,887.1億円",
+    "revenue": "11,823.6億円"
+   }
   },
   {
    "id": "2768",
    "name": "双日",
    "code": "2768",
    "group": "商社",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「商社」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "自動車、航空・社会インフラ、エネルギー・ヘルスケア、金属・資源・リサイクル、化学、生活産業・アグリビジネス、リテール・コンシューマーサービス等のセグメントを持つ総合商社。決算期は3月期、会計基準はIFRS。revenueは収益、netIncomeは親会社の所有者に帰属する当期利益、equityRatioは親会社所有者帰属持分比率。連結損益計算書に営業利益（営業活動に係る利益）の行はなく、営業利益は開示されていないため、他社の営業利益とは定義が異なり直接比較できない。代わりに税引前利益を併記する。",
+   "commentary": "収益は24,146.5億円→25,097.1億円→27,573.5億円、税引前利益は1,255.0億円→1,353.0億円→1,156.3億円、純利益は1,036.1億円、親会社所有者帰属持分比率は29.9%、営業CFは167.6億円だった。2026年3月期は売上総利益が3,675億円（前期比6.0%増）と増えた一方、会社は赤字・不振事業の見極めと構造改革による一定の損失処理で計画未達・前期比減益になったと説明している。セグメント別純利益はエネルギー・ヘルスケア319億円、化学200億円等が支え、自動車は53億円の損失だった。背景には資源市況や海外自動車事業の不調と、得意領域を塊に育てる事業ポートフォリオの入替がある。次に見る点はセグメント別売上総利益・純利益、税引前利益、営業CFと基礎的営業CFの差である。分からないことは、構造改革の損失処理が今後も続くかどうかとその金額である。",
+   "nextCheck": "セグメント別売上総利益・当期純利益、税引前利益、親会社所有者帰属持分比率、営業CF。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-01",
+     "title": "双日 2026年3月期 決算短信〔IFRS会計基準〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/27680/081220260327590884_tse-acedifsm-27680-20260501327680-ixbrl.htm"
+    },
+    {
+     "date": "2027-01-01",
+     "title": "双日（2768）の業績・財務（出典：EDINET有価証券報告書）",
+     "url": "https://finance.limo.media/stocks/2768/financials"
     }
-   ]
+   ],
+   "accounting": "IFRS",
+   "dataNote": "2027-01-01確認。数値は決算短信の百万円表示を億円に換算（÷100、小数第1位、四捨五入）。IFRSの連結損益計算書に営業利益の行がないためoperatingProfit・operatingMarginは登録せず、税引前利益（2024年3月期1,255.0億円、2025年3月期1,353.0億円、2026年3月期1,156.3億円）を解説とmetricsに併記した。2024年3月期の数値はEDINET有価証券報告書を出典とする集計で確認した。2026年3月期決算短信では期中における連結範囲の重要な変更は「無」。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 32.0,
+     "netIncome": 1007.7,
+     "operatingCF": 1121.9,
+     "period": "2024年3月期",
+     "revenue": 24146.5
+    },
+    {
+     "equityRatio": 31.4,
+     "netIncome": 1106.4,
+     "operatingCF": -166.9,
+     "period": "2025年3月期",
+     "revenue": 25097.1
+    },
+    {
+     "equityRatio": 29.9,
+     "netIncome": 1036.1,
+     "operatingCF": 167.6,
+     "period": "2026年3月期",
+     "revenue": 27573.5
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "29.9%",
+    "netIncome": "1,036.1億円",
+    "operatingCF": "167.6億円",
+    "operatingMargin": "—",
+    "operatingProfit": "—（税引前利益 1,156.3億円）",
+    "revenue": "27,573.5億円"
+   }
   },
   {
    "id": "8015",
    "name": "豊田通商",
    "code": "8015",
    "group": "商社",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「商社」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "総合商社。自動車関連とアフリカ事業。 売上収益11兆5,619億円。",
+   "commentary": "3期推移では売上高101,890億円→115,619億円、営業利益4,416億円→5,452億円（営業利益率4.7%）、自己資本比率37.0%、営業CF4,612億円。単年要因と構造要因を分けて確認する。",
+   "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
+     "title": "総合商社 売上高ランキング（集計）",
      "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "url": "https://www.kigyo-kenkyu-note.com/industry/trading/"
+    },
+    {
+     "title": "株探 8015 業績・財務推移（集計）",
+     "date": "2026-12-21",
+     "url": "https://kabutan.jp/stock/finance?code=8015"
     }
-   ]
+   ],
+   "accounting": "—",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "115,619億円",
+    "operatingProfit": "5,452億円",
+    "operatingMargin": "4.7%",
+    "netIncome": "3,705億円",
+    "equityRatio": "37.0%",
+    "operatingCF": "4,612億円"
+   },
+   "peers": [],
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 101890,
+     "operatingProfit": 4416,
+     "operatingMargin": 4.3,
+     "netIncome": 3314,
+     "equityRatio": 34.9,
+     "operatingCF": 5421
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 103096,
+     "operatingProfit": 4972,
+     "operatingMargin": 4.8,
+     "netIncome": 3625,
+     "equityRatio": 37.2,
+     "operatingCF": 5119
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 115619,
+     "operatingProfit": 5452,
+     "operatingMargin": 4.7,
+     "netIncome": 3705,
+     "equityRatio": 37.0,
+     "operatingCF": 4612
+    }
+   ],
+   "historyUnit": "億円"
   },
   {
    "id": "1721",
    "name": "コムシスホールディングス",
    "code": "1721",
    "group": "建設",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「建設」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "通信キャリア事業、ITソリューション事業、社会システム関連事業を持つ情報通信インフラ建設の持株会社。決算期は3月期、会計基準は日本基準。netIncomeは親会社株主に帰属する当期純利益、equityRatioは自己資本比率。",
+   "commentary": "売上高は5,711.9億円→6,146.3億円→6,306.6億円、営業利益は392.2億円→460.0億円→509.0億円（利益率8.1%）、純利益は363.1億円、自己資本比率は70.7%、営業CFは424.7億円だった。理由について会社は、通信キャリア事業でNTT設備事業の通信品質改善工事や10G光回線の開通工事が堅調で、ITソリューション事業で大型案件が順調に進捗し、社会システム関連事業は前期の一過性要因の反動で減収ながら生産性向上で増益になったと説明している。背景には通信品質改善やデータセンター案件等のインフラ投資と、DX活用による業務効率化がある。次に見る点は受注高、セグメント別売上高・営業利益、自己資本比率と営業CFである。分からないことは、通信キャリアの設備投資動向が受注に与える影響の金額である。",
+   "nextCheck": "受注高、セグメント別売上高・営業利益（通信キャリア・ITソリューション・社会システム関連）、自己資本比率と営業CF。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-12",
+     "title": "コムシスホールディングス 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/17210/081220260511523806_tse-acedjpsm-17210-20260512317210-ixbrl.htm"
+    },
+    {
+     "date": "2025-05-09",
+     "title": "コムシスホールディングス 2025年3月期 決算短信〔日本基準〕（連結）",
+     "url": "https://www2.infomart.co.jp/web/jp/images/upload/3244/010120250425525108_20572978.pdf"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "dataNote": "2027-01-01確認。数値は決算短信の百万円表示を億円に換算（÷100、小数第1位、四捨五入）、operatingMarginはoperatingProfit÷revenue×100で算出（小数第1位）。2026年3月期決算短信では期中における連結範囲の重要な変更は「無」、会計方針の変更は「無」。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 70.3,
+     "netIncome": 274.5,
+     "operatingCF": 442.8,
+     "operatingMargin": 6.9,
+     "operatingProfit": 392.2,
+     "period": "2024年3月期",
+     "revenue": 5711.9
+    },
+    {
+     "equityRatio": 69.3,
+     "netIncome": 300.8,
+     "operatingCF": 166.3,
+     "operatingMargin": 7.5,
+     "operatingProfit": 460.0,
+     "period": "2025年3月期",
+     "revenue": 6146.3
+    },
+    {
+     "equityRatio": 70.7,
+     "netIncome": 363.1,
+     "operatingCF": 424.7,
+     "operatingMargin": 8.1,
+     "operatingProfit": 509.0,
+     "period": "2026年3月期",
+     "revenue": 6306.6
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "70.7%",
+    "netIncome": "363.1億円",
+    "operatingCF": "424.7億円",
+    "operatingMargin": "8.1%",
+    "operatingProfit": "509.0億円",
+    "revenue": "6,306.6億円"
+   }
   },
   {
    "id": "1801",
    "name": "大成建設",
    "code": "1801",
    "group": "建設",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「建設」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "ゼネコン大手。 売上高2兆891億円（2026年3月期）。",
+   "commentary": "3期推移では売上高17,650億円→20,891億円、営業利益265億円→1,880億円（営業利益率9.0%）、自己資本比率34.9%、営業CF1,473億円。単年要因と構造要因を分けて確認する。",
+   "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
+     "title": "ゼネコン 売上高ランキング（集計）",
      "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "url": "https://construction-dx.com/industry/general-contractor-ranking"
+    },
+    {
+     "title": "株探 1801 業績・財務推移（集計）",
+     "date": "2026-12-21",
+     "url": "https://kabutan.jp/stock/finance?code=1801"
     }
-   ]
+   ],
+   "accounting": "—",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "20,891億円",
+    "operatingProfit": "1,880億円",
+    "operatingMargin": "9.0%",
+    "netIncome": "1,700億円",
+    "equityRatio": "34.9%",
+    "operatingCF": "1,473億円"
+   },
+   "peers": [],
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 17650,
+     "operatingProfit": 265,
+     "operatingMargin": 1.5,
+     "netIncome": 403,
+     "equityRatio": 36.0,
+     "operatingCF": 406
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 21542,
+     "operatingProfit": 1202,
+     "operatingMargin": 5.6,
+     "netIncome": 1238,
+     "equityRatio": 35.7,
+     "operatingCF": -138
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 20891,
+     "operatingProfit": 1880,
+     "operatingMargin": 9.0,
+     "netIncome": 1700,
+     "equityRatio": 34.9,
+     "operatingCF": 1473
+    }
+   ],
+   "historyUnit": "億円"
   },
   {
    "id": "1802",
    "name": "大林組",
    "code": "1802",
    "group": "建設",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「建設」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "ゼネコン大手。 売上高2兆5,863億円（2026年3月期）。",
+   "commentary": "3期推移では売上高23,252億円→25,863億円、営業利益794億円→1,947億円（営業利益率7.5%）、自己資本比率40.0%、営業CF2,529億円。単年要因と構造要因を分けて確認する。",
+   "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
+     "title": "ゼネコン 売上高ランキング（集計）",
      "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "url": "https://construction-dx.com/industry/general-contractor-ranking"
+    },
+    {
+     "title": "株探 1802 業績・財務推移（集計）",
+     "date": "2026-12-21",
+     "url": "https://kabutan.jp/stock/finance?code=1802"
     }
-   ]
+   ],
+   "accounting": "—",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "25,863億円",
+    "operatingProfit": "1,947億円",
+    "operatingMargin": "7.5%",
+    "netIncome": "1,738億円",
+    "equityRatio": "40.0%",
+    "operatingCF": "2,529億円"
+   },
+   "peers": [],
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 23252,
+     "operatingProfit": 794,
+     "operatingMargin": 3.4,
+     "netIncome": 751,
+     "equityRatio": 38.1,
+     "operatingCF": 504
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 25908,
+     "operatingProfit": 1425,
+     "operatingMargin": 5.5,
+     "netIncome": 1454,
+     "equityRatio": 38.1,
+     "operatingCF": 842
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 25863,
+     "operatingProfit": 1947,
+     "operatingMargin": 7.5,
+     "netIncome": 1738,
+     "equityRatio": 40.0,
+     "operatingCF": 2529
+    }
+   ],
+   "historyUnit": "億円"
   },
   {
    "id": "1803",
    "name": "清水建設",
    "code": "1803",
    "group": "建設",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「建設」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "ゼネコン大手。 売上高2兆578億円（2026年3月期）。",
+   "commentary": "3期推移では売上高20,055億円→20,578億円、営業利益-247億円→1,187億円（営業利益率5.8%）、自己資本比率36.8%、営業CF416億円。単年要因と構造要因を分けて確認する。",
+   "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
+     "title": "ゼネコン 売上高ランキング（集計）",
      "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "url": "https://construction-dx.com/industry/general-contractor-ranking"
+    },
+    {
+     "title": "株探 1803 業績・財務推移（集計）",
+     "date": "2026-12-21",
+     "url": "https://kabutan.jp/stock/finance?code=1803"
     }
-   ]
+   ],
+   "accounting": "—",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "20,578億円",
+    "operatingProfit": "1,187億円",
+    "operatingMargin": "5.8%",
+    "netIncome": "1,266億円",
+    "equityRatio": "36.8%",
+    "operatingCF": "416億円"
+   },
+   "peers": [],
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 20055,
+     "operatingProfit": -247,
+     "operatingMargin": -1.2,
+     "netIncome": 172,
+     "equityRatio": 35.0,
+     "operatingCF": -213
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 19444,
+     "operatingProfit": 710,
+     "operatingMargin": 3.7,
+     "netIncome": 660,
+     "equityRatio": 34.1,
+     "operatingCF": 1591
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 20578,
+     "operatingProfit": 1187,
+     "operatingMargin": 5.8,
+     "netIncome": 1266,
+     "equityRatio": 36.8,
+     "operatingCF": 416
+    }
+   ],
+   "historyUnit": "億円"
   },
   {
    "id": "1808",
    "name": "長谷工コーポレーション",
    "code": "1808",
    "group": "建設",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「建設」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "建設関連事業、不動産関連事業、管理運営事業、海外事業を持つマンション特化の総合建設会社。決算期は3月期、会計基準は日本基準。netIncomeは親会社株主に帰属する当期純利益、equityRatioは自己資本比率。2026年3月期から報告セグメントの区分が変更され、前期数値は変更後の区分に組み替えられている。",
+   "commentary": "売上高は10,944.2億円→11,773.5億円→12,731.4億円、営業利益は857.5億円→847.0億円→987.4億円（利益率7.8%）、純利益は548.4億円、自己資本比率は39.7%、営業CFは1,574.1億円だった。理由について会社は、完成工事高の増加と不動産の取扱量増加で増収となり、受注時採算の改善で完成工事総利益率が上昇して増益になったと説明している。営業CFの大幅増は棚卸資産の減少による資金増加542億円が主因で、前期は39.2億円にとどまっていた。背景には首都圏のマンション供給絞り込みと価格上昇、資材・労務費の高騰がある。次に見る点は受注高と完成工事総利益率、セグメント別営業利益（海外事業の損失含む）、棚卸資産と営業CFである。分からないことは、マンション価格上昇が販売と受注採算に与える今後の影響である。",
+   "nextCheck": "受注高、完成工事総利益率、セグメント別売上高・営業利益、自己資本比率と営業CF、棚卸資産。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-15",
+     "title": "長谷工コーポレーション 2026年3月期 決算短信〔日本基準〕（連結）",
+     "url": "https://monex-open-disclose.ifis.co.jp/1fd/140120260515536329.pdf"
+    },
+    {
+     "date": "2025-05-14",
+     "title": "長谷工コーポレーション 2025年3月期 決算短信〔日本基準〕（連結）",
+     "url": "https://assets.minkabu.jp/news/article_media_content/urn:newsml:tdnet.info:20250514548667/010120250514548667.pdf"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "dataNote": "2027-01-01確認。数値は決算短信の百万円表示を億円に換算（÷100、小数第1位、四捨五入）、operatingMarginはoperatingProfit÷revenue×100で算出（小数第1位）。2026年3月期は連結範囲の重要な変更が「有」で新規6社（株式会社ウッドフレンズ及び同社子会社4社、HASEKO UK LIMITED）、除外1社。2025年3月期の純利益344.5億円は前期比38.5%減だったため、2026年3月期の増益率59.2%はその反動を含む。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 37.8,
+     "netIncome": 560.4,
+     "operatingCF": 1150.2,
+     "operatingMargin": 7.8,
+     "operatingProfit": 857.5,
+     "period": "2024年3月期",
+     "revenue": 10944.2
+    },
+    {
+     "equityRatio": 39.0,
+     "netIncome": 344.5,
+     "operatingCF": 39.2,
+     "operatingMargin": 7.2,
+     "operatingProfit": 847.0,
+     "period": "2025年3月期",
+     "revenue": 11773.5
+    },
+    {
+     "equityRatio": 39.7,
+     "netIncome": 548.4,
+     "operatingCF": 1574.1,
+     "operatingMargin": 7.8,
+     "operatingProfit": 987.4,
+     "period": "2026年3月期",
+     "revenue": 12731.4
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "39.7%",
+    "netIncome": "548.4億円",
+    "operatingCF": "1,574.1億円",
+    "operatingMargin": "7.8%",
+    "operatingProfit": "987.4億円",
+    "revenue": "12,731.4億円"
+   }
   },
   {
    "id": "1812",
    "name": "鹿島建設",
    "code": "1812",
    "group": "建設",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「建設」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "ゼネコン最大手。 売上高3兆673億円（2026年3月期）。",
+   "commentary": "3期推移では売上高26,652億円→30,673億円、営業利益1,362億円→2,408億円（営業利益率7.9%）、自己資本比率39.0%、営業CF1,146億円。単年要因と構造要因を分けて確認する。",
+   "nextCheck": "決算短信・有価証券報告書等で利益率、自己資本比率、営業CFを確認し、3期データ化する。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
+     "title": "ゼネコン 売上高ランキング（集計）",
      "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "url": "https://construction-dx.com/industry/general-contractor-ranking"
+    },
+    {
+     "title": "株探 1812 業績・財務推移（集計）",
+     "date": "2026-12-21",
+     "url": "https://kabutan.jp/stock/finance?code=1812"
     }
-   ]
+   ],
+   "accounting": "—",
+   "fiscalYearEnd": "3月期",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "revenue": "30,673億円",
+    "operatingProfit": "2,408億円",
+    "operatingMargin": "7.9%",
+    "netIncome": "1,773億円",
+    "equityRatio": "39.0%",
+    "operatingCF": "1,146億円"
+   },
+   "peers": [],
+   "history": [
+    {
+     "period": "2024年3月期",
+     "revenue": 26652,
+     "operatingProfit": 1362,
+     "operatingMargin": 5.1,
+     "netIncome": 1150,
+     "equityRatio": 38.6,
+     "operatingCF": 1237
+    },
+    {
+     "period": "2025年3月期",
+     "revenue": 29118,
+     "operatingProfit": 1519,
+     "operatingMargin": 5.2,
+     "netIncome": 1258,
+     "equityRatio": 36.4,
+     "operatingCF": 306
+    },
+    {
+     "period": "2026年3月期",
+     "revenue": 30673,
+     "operatingProfit": 2408,
+     "operatingMargin": 7.9,
+     "netIncome": 1773,
+     "equityRatio": 39.0,
+     "operatingCF": 1146
+    }
+   ],
+   "historyUnit": "億円"
   },
   {
    "id": "1925",
    "name": "大和ハウス工業",
    "code": "1925",
    "group": "建設",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「建設」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "戸建住宅事業、賃貸住宅事業、マンション事業、商業施設事業、事業施設事業、環境エネルギー事業等を持つ住宅・不動産開発の総合会社。決算期は3月期、会計基準は日本基準。netIncomeは親会社株主に帰属する当期純利益、equityRatioは自己資本比率。",
+   "commentary": "売上高は52,029.2億円→54,348.2億円→55,768.6億円、営業利益は4,402.1億円→5,462.8億円→6,148.8億円（利益率11.0%）、純利益は3,505.7億円、自己資本比率は34.4%、営業CFは1,892.8億円だった。理由について会社は、戸建住宅事業の売上高が前期比17.3%増・営業利益が123.0%増、賃貸住宅事業と商業施設事業も増収増益となった一方、事業施設事業は開発物件売却の減少で減収減益になったと説明している。営業利益には退職給付数理差異等償却益1,156.8億円が含まれ、これを除いた営業利益は4,992.0億円（前期比12.2%増）である。背景には戸建・賃貸・商業施設と事業施設の開発売却で動きが分かれる事業ポートフォリオがある。次に見る点は退職給付数理差異等を除いた営業利益、セグメント別売上高・営業利益、自己資本比率と営業CFである。分からないことは、退職給付数理差異等の今後の金額と開発物件売却の時期・規模である。",
+   "nextCheck": "退職給付数理差異等を除いた営業利益、セグメント別売上高・営業利益（戸建住宅・賃貸住宅・商業施設・事業施設）、自己資本比率と営業CF。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-13",
+     "title": "大和ハウス工業 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/19250/081220260512524816_tse-acedjpsm-19250-20260513319250-ixbrl.htm"
+    },
+    {
+     "date": "2025-05-13",
+     "title": "大和ハウス工業 2025年3月期 決算短信〔日本基準〕（連結）",
+     "url": "https://assets.minkabu.jp/news/article_media_content/urn:newsml:tdnet.info:20250512540333/010120250512540333.pdf"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "dataNote": "2027-01-02確認。数値は決算短信の百万円表示を億円に換算（÷100、小数第1位、四捨五入）、operatingMarginはoperatingProfit÷revenue×100で算出（小数第1位）。2026年3月期決算短信では期中における連結範囲の重要な変更は「有」で新規1社（CRC Holdings LLC）、会計方針の変更は「無」。2024年3月期の数値は2025年3月期決算短信の比較数値で確認した。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 37.3,
+     "netIncome": 2987.5,
+     "operatingCF": 3022.9,
+     "operatingMargin": 8.5,
+     "operatingProfit": 4402.1,
+     "period": "2024年3月期",
+     "revenue": 52029.2
+    },
+    {
+     "equityRatio": 37.1,
+     "netIncome": 3250.6,
+     "operatingCF": 4205.6,
+     "operatingMargin": 10.1,
+     "operatingProfit": 5462.8,
+     "period": "2025年3月期",
+     "revenue": 54348.2
+    },
+    {
+     "equityRatio": 34.4,
+     "netIncome": 3505.7,
+     "operatingCF": 1892.8,
+     "operatingMargin": 11.0,
+     "operatingProfit": 6148.8,
+     "period": "2026年3月期",
+     "revenue": 55768.6
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "34.4%",
+    "netIncome": "3,505.7億円",
+    "operatingCF": "1,892.8億円",
+    "operatingMargin": "11.0%",
+    "operatingProfit": "6,148.8億円",
+    "revenue": "55,768.6億円"
+   }
   },
   {
    "id": "1928",
    "name": "積水ハウス",
    "code": "1928",
    "group": "建設",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「建設」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "請負型（戸建住宅、賃貸・事業用建物、建築・土木）、ストック型（賃貸住宅管理、リフォーム）、開発型（仲介・不動産、マンション、都市再開発）、国際事業を持つ住宅会社。決算期は1月期、会計基準は日本基準。netIncomeは親会社株主に帰属する当期純利益、equityRatioは自己資本比率。",
+   "commentary": "売上高は31,072.4億円→40,585.8億円→41,979.2億円、営業利益は2,709.6億円→3,313.7億円→3,414.0億円（利益率8.1%）、純利益は2,321.0億円、自己資本比率は42.7%、営業CFは2,163.3億円だった。2025年1月期の売上高は前期比30.6%増と大きく伸び、自己資本比率は52.3%から40.8%へ下がった後、2026年1月期に42.7%へ戻った。2026年1月期について会社は、戸建住宅事業の売上高が前期比0.0%減・営業利益が4.3%増、賃貸住宅管理事業の売上高が3.7%増・営業利益が21.5%増となった一方、国際事業の営業利益は50.5%減になったと示している。背景には国内の請負型・ストック型・開発型と、米国を中心とする国際事業を併せ持つ事業構成がある。次に見る点は国際事業の売上高・営業利益、賃貸住宅管理事業、自己資本比率と営業CFである。分からないことは、国際事業の利益率低下が今後どの程度続くかとその金額である。",
+   "nextCheck": "国際事業の売上高・営業利益、セグメント別売上高・営業利益（戸建住宅・賃貸住宅管理・開発型）、自己資本比率と営業CF、受注高。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-03-05",
+     "title": "積水ハウス 2026年1月期 決算短信〔日本基準〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/19280/081220260304576061_tse-acedjpsm-19280-20260305319280-ixbrl.htm"
+    },
+    {
+     "date": "2024-03-07",
+     "title": "積水ハウス 2024年1月期 決算短信〔日本基準〕（連結）",
+     "url": "https://minkabu.jp/news/media_content/2002286.pdf"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "dataNote": "2027-01-02確認。1月期のため、2027-01-02時点で確定済みの直近通期は2026年1月期（2025年2月1日〜2026年1月31日）である。数値は決算短信の百万円表示を億円に換算（÷100、小数第1位、四捨五入）、operatingMarginはoperatingProfit÷revenue×100で算出（小数第1位）。2026年1月期決算短信では期中における連結範囲の重要な変更は「無」、会計基準等の改正に伴う会計方針の変更は「有」。2025年1月期の数値は2026年1月期決算短信の比較数値で確認した。",
+   "fiscalYearEnd": "1月期",
+   "history": [
+    {
+     "equityRatio": 52.3,
+     "netIncome": 2023.3,
+     "operatingCF": 156.8,
+     "operatingMargin": 8.7,
+     "operatingProfit": 2709.6,
+     "period": "2024年1月期",
+     "revenue": 31072.4
+    },
+    {
+     "equityRatio": 40.8,
+     "netIncome": 2177.1,
+     "operatingCF": 628.9,
+     "operatingMargin": 8.2,
+     "operatingProfit": 3313.7,
+     "period": "2025年1月期",
+     "revenue": 40585.8
+    },
+    {
+     "equityRatio": 42.7,
+     "netIncome": 2321.0,
+     "operatingCF": 2163.3,
+     "operatingMargin": 8.1,
+     "operatingProfit": 3414.0,
+     "period": "2026年1月期",
+     "revenue": 41979.2
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年1月期",
+   "metrics": {
+    "equityRatio": "42.7%",
+    "netIncome": "2,321.0億円",
+    "operatingCF": "2,163.3億円",
+    "operatingMargin": "8.1%",
+    "operatingProfit": "3,414.0億円",
+    "revenue": "41,979.2億円"
+   }
   },
   {
    "id": "1963",
    "name": "日揮ホールディングス",
    "code": "1963",
    "group": "建設",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「建設」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "石油・ガス・LNG・化学などのプラントの設計・調達・建設（EPC）を中心とする総合エンジニアリング事業と、触媒・ファインケミカル・ファインセラミックスを製造・販売する機能材製造事業を持つ持株会社。決算期は3月期、会計基準は日本基準。netIncomeは親会社株主に帰属する当期純利益、equityRatioは自己資本比率。",
+   "commentary": "売上高は8,326.0億円→8,580.8億円→7,452.8億円、営業損益は△190.0億円→△114.7億円→354.0億円（利益率4.7%）、純利益は418.4億円、自己資本比率は51.2%、営業CFは799.0億円だった。理由について会社は、総合エンジニアリング事業で海外大型プロジェクトが複数完工するなど国内外の大型プロジェクトで着実な遂行を継続し全体として採算が改善したこと、機能材製造事業で海外向け石油精製触媒の需要拡大とファインケミカル・ファインセラミックスの需要拡大があったと説明している。背景にはLNGなどエネルギー分野の設備投資、半導体・データセンター関連施設の需要がある一方、金利上昇や建設費用増加による顧客の投資決定先送りと中東情勢の緊迫化がある。次に見る点は受注高と受注残高、セグメント別売上高・営業利益、中東プロジェクトへの影響、営業CFである。分からないことは、中東情勢の影響額と先送りされた案件の正式受注時期である。",
+   "nextCheck": "受注高、受注残高、セグメント別売上高・営業利益（総合エンジニアリング・機能材製造）、中東プロジェクトへの影響、自己資本比率と営業CF。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-14",
+     "title": "日揮ホールディングス 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/19630/140120260513530470.pdf"
+    },
+    {
+     "date": "2025-05-14",
+     "title": "日揮ホールディングス 2025年3月期 決算短信〔日本基準〕（連結）",
+     "url": "https://assets.minkabu.jp/news/article_media_content/urn:newsml:tdnet.info:20250513547086/010120250513547086.pdf"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "dataNote": "2027-01-02確認。数値は決算短信の百万円表示を億円に換算（÷100、小数第1位、四捨五入）、operatingMarginはoperatingProfit÷revenue×100で算出（小数第1位）。2026年3月期決算短信では期中における連結範囲の重要な変更は「無」、会計方針の変更は「無」。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 48.7,
+     "netIncome": -78.3,
+     "operatingCF": 110.9,
+     "operatingMargin": -2.3,
+     "operatingProfit": -190.0,
+     "period": "2024年3月期",
+     "revenue": 8326.0
+    },
+    {
+     "equityRatio": 49.8,
+     "netIncome": -4.0,
+     "operatingCF": 467.6,
+     "operatingMargin": -1.3,
+     "operatingProfit": -114.7,
+     "period": "2025年3月期",
+     "revenue": 8580.8
+    },
+    {
+     "equityRatio": 51.2,
+     "netIncome": 418.4,
+     "operatingCF": 799.0,
+     "operatingMargin": 4.7,
+     "operatingProfit": 354.0,
+     "period": "2026年3月期",
+     "revenue": 7452.8
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "51.2%",
+    "netIncome": "418.4億円",
+    "operatingCF": "799.0億円",
+    "operatingMargin": "4.7%",
+    "operatingProfit": "354.0億円",
+    "revenue": "7,452.8億円"
+   }
   },
   {
    "id": "5631",
    "name": "日本製鋼所",
    "code": "5631",
    "group": "機械",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「機械」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "樹脂製造・加工機械、成形機、防衛関連機器などの産業機械事業と、発電用部材・原子力関連部材などの素形材・エンジニアリング事業を持つ機械メーカー。決算期は3月期、会計基準は日本基準。netIncomeは親会社株主に帰属する当期純利益、equityRatioは自己資本比率。",
+   "commentary": "売上高は2,525.0億円→2,485.6億円→2,748.5億円、営業利益は180.1億円→228.2億円→253.1億円（利益率9.2%）、純利益は192.4億円、自己資本比率は49.4%、営業CFは△168.9億円だった。理由について会社は、全般に豊富な受注残を背景に増収となり、主に売上増と代価改善により増益になったと説明している。産業機械事業は防衛関連機器とその他の産業機械が伸長して売上高2,262億円・営業利益200億円、素形材・エンジニアリング事業は売上高457億円・営業利益88億円だった。背景には防衛関連機器と電力・原子力製品の需要がある一方、樹脂製造・加工機械では設備投資手控えの影響への注視が挙げられている。営業CFは利益計上にもかかわらず2期連続のマイナスで、前期の△45.7億円からマイナス幅が拡大した。次に見る点は受注高と受注残高、セグメント別売上高・営業利益、営業CFと仕掛品などの運転資本である。分からないことは、営業CFが利益と逆向きになった運転資本項目別の寄与額である。",
+   "nextCheck": "受注高、受注残高、セグメント別売上高・営業利益（産業機械・素形材・エンジニアリング）、自己資本比率と営業CF、仕掛品などの運転資本。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-13",
+     "title": "日本製鋼所 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/56310/081220260508520684_tse-acedjpsm-56310-20260513356310-ixbrl.htm"
+    },
+    {
+     "date": "2026-05-19",
+     "title": "日本製鋼所 2026年3月期 決算説明資料",
+     "url": "https://webcast.net-ir.ne.jp/56312605/hWNWIcWltX/slide.pdf"
+    },
+    {
+     "date": "2025-05-13",
+     "title": "日本製鋼所 2025年3月期 決算短信〔日本基準〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/56310/140120250430528278.pdf"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "dataNote": "2027-01-02確認。数値は決算短信の百万円表示を億円に換算（÷100、小数第1位、四捨五入）、operatingMarginはoperatingProfit÷revenue×100で算出（小数第1位）。2026年3月期決算短信では期中における連結範囲の重要な変更は「無」、会計方針の変更は「無」。セグメント数値は2026年3月期決算説明資料の億円表示による。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 48.3,
+     "netIncome": 142.8,
+     "operatingCF": 217.1,
+     "operatingMargin": 7.1,
+     "operatingProfit": 180.1,
+     "period": "2024年3月期",
+     "revenue": 2525.0
+    },
+    {
+     "equityRatio": 48.5,
+     "netIncome": 179.6,
+     "operatingCF": -45.7,
+     "operatingMargin": 9.2,
+     "operatingProfit": 228.2,
+     "period": "2025年3月期",
+     "revenue": 2485.6
+    },
+    {
+     "equityRatio": 49.4,
+     "netIncome": 192.4,
+     "operatingCF": -168.9,
+     "operatingMargin": 9.2,
+     "operatingProfit": 253.1,
+     "period": "2026年3月期",
+     "revenue": 2748.5
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "49.4%",
+    "netIncome": "192.4億円",
+    "operatingCF": "-168.9億円",
+    "operatingMargin": "9.2%",
+    "operatingProfit": "253.1億円",
+    "revenue": "2,748.5億円"
+   }
   },
   {
    "id": "6103",
    "name": "オークマ",
    "code": "6103",
    "group": "機械",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「機械」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "NC旋盤、マシニングセンタ、複合加工機、NC研削盤等の工作機械の製造・販売とアフターサービスを主な事業とする工作機械メーカー。決算期は3月期、会計基準は日本基準。netIncomeは親会社株主に帰属する当期純利益、equityRatioは自己資本比率。",
+   "commentary": "売上高は2,279.9億円→2,068.2億円→2,358.9億円、営業利益は253.6億円→146.5億円→155.1億円（利益率6.6%）、純利益は125.5億円、自己資本比率は72.0%、営業CFは238.2億円だった。理由について会社は、連結受注額が2,408.4億円（前期比11.7%増）となり、部材コスト上昇や輸送コスト高止まり、人的資本投資の影響を受ける中、生産効率向上や内製化、コスト増加・米国関税負担の販売価格への転嫁に努め、下期に豊富な受注残を生産・出荷して売上・利益を確保したと説明している。上期は工場操業度の回復遅れと契約納期の下期集中が下押し要因だった。背景には労働力不足を背景とした自動化・省人化需要や米国中心の生産国内回帰がある一方、欧州需要は弱含みで推移した。次に見る点は受注高・受注残高、地域別売上高・営業利益、自己資本比率と営業CFである。分からないことは、米国関税負担の価格転嫁が今後の受注と利益率に与える金額である。",
+   "nextCheck": "受注高・受注残高、地域別（日本・米州・欧州・アジア・パシフィック）売上高・営業利益、自己資本比率と営業CF。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-12",
+     "title": "オークマ 2026年3月期 決算短信〔日本基準〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/61030/081220260511522592_tse-acedjpsm-61030-20260512361030-ixbrl.htm"
+    },
+    {
+     "date": "2025-05-09",
+     "title": "オークマ 2025年3月期 決算短信〔日本基準〕（連結）",
+     "url": "https://www2.infomart.co.jp/web/jp/images/upload/3245/010120250508535279_20575252.pdf"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "dataNote": "2027-01-02確認。数値は決算短信の百万円表示を億円に換算（÷100、小数第1位、四捨五入）、operatingMarginはoperatingProfit÷revenue×100で算出（小数第1位）。2026年3月期決算短信では期中における連結範囲の重要な変更は「無」、会計方針の変更は「無」。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 76.6,
+     "netIncome": 193.8,
+     "operatingCF": 52.5,
+     "operatingMargin": 11.1,
+     "operatingProfit": 253.6,
+     "period": "2024年3月期",
+     "revenue": 2279.9
+    },
+    {
+     "equityRatio": 76.3,
+     "netIncome": 95.9,
+     "operatingCF": 178.0,
+     "operatingMargin": 7.1,
+     "operatingProfit": 146.5,
+     "period": "2025年3月期",
+     "revenue": 2068.2
+    },
+    {
+     "equityRatio": 72.0,
+     "netIncome": 125.5,
+     "operatingCF": 238.2,
+     "operatingMargin": 6.6,
+     "operatingProfit": 155.1,
+     "period": "2026年3月期",
+     "revenue": 2358.9
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "72.0%",
+    "netIncome": "125.5億円",
+    "operatingCF": "238.2億円",
+    "operatingMargin": "6.6%",
+    "operatingProfit": "155.1億円",
+    "revenue": "2,358.9億円"
+   }
   },
   {
    "id": "6113",
    "name": "アマダ",
    "code": "6113",
    "group": "機械",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「機械」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "レーザマシン、パンチプレス、プレスブレーキ等の板金市場向け商品と微細溶接機を扱う金属加工機械事業、金切帯鋸盤、研削盤、メカニカルプレス等を扱う金属工作機械事業を持つ金属加工機械メーカー。決算期は3月期、会計基準はIFRS。revenueは売上収益、netIncomeは親会社の所有者に帰属する当期利益、equityRatioは親会社所有者帰属持分比率。2026年3月期に株式会社エイチアンドエフとビアメカニクス株式会社を連結子会社化した。",
+   "commentary": "売上収益は4,035.0億円→3,966.7億円→4,373.7億円、営業利益は565.1億円→490.8億円→448.0億円（利益率10.2%）、純利益は305.5億円、親会社所有者帰属持分比率は69.4%、営業CFは580.7億円だった。理由について会社は、顧客工場の建設遅延などによる受注残の消化遅延が見られたものの、M&Aによる事業寄与やAI普及に伴うデータセンター関連投資の恩恵で増収となり、金属加工機械事業は3,264.9億円（前期比1.1%減）、金属工作機械事業は883.5億円（同35.5%増）だった一方、米国の関税影響や人件費上昇などのコスト増で営業利益は減ったと説明している。背景には米国関税政策や中東情勢の緊迫化による先行き不透明感と、データセンター関連の設備投資需要がある。次に見る点は事業別売上収益・営業利益、連結子会社化したエイチアンドエフとビアメカニクスの寄与、親会社所有者帰属持分比率と営業CFである。分からないことは、M&Aに伴う無形資産償却や米国関税コストが今後の利益に与える金額である。",
+   "nextCheck": "事業別（金属加工機械・金属工作機械）売上収益・営業利益、エイチアンドエフとビアメカニクスの寄与、親会社所有者帰属持分比率と営業CF。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-14",
+     "title": "アマダ 2026年3月期 決算短信〔IFRS〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/61130/081220260513530498_tse-acedifsm-61130-20260514361130-ixbrl.htm"
+    },
+    {
+     "date": "2025-05-15",
+     "title": "アマダ 2025年3月期 決算短信〔IFRS〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/61130/140120250514548973.pdf"
     }
-   ]
+   ],
+   "accounting": "IFRS",
+   "dataNote": "2027-01-02確認。決算期は3月期（2026年3月期は2025年4月1日～2026年3月31日）であることを決算短信で確認した。数値は決算短信の百万円表示を億円に換算（÷100、小数第1位、四捨五入）、operatingMarginはoperatingProfit÷revenue×100で算出（小数第1位）。2026年3月期は期中における連結範囲の重要な変更が「有」で新規13社（株式会社エイチアンドエフ及び子会社4社、ビアメカニクス株式会社及び子会社7社）。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 77.8,
+     "netIncome": 406.4,
+     "operatingCF": 476.0,
+     "operatingMargin": 14.0,
+     "operatingProfit": 565.1,
+     "period": "2024年3月期",
+     "revenue": 4035.0
+    },
+    {
+     "equityRatio": 79.9,
+     "netIncome": 323.9,
+     "operatingCF": 461.9,
+     "operatingMargin": 12.4,
+     "operatingProfit": 490.8,
+     "period": "2025年3月期",
+     "revenue": 3966.7
+    },
+    {
+     "equityRatio": 69.4,
+     "netIncome": 305.5,
+     "operatingCF": 580.7,
+     "operatingMargin": 10.2,
+     "operatingProfit": 448.0,
+     "period": "2026年3月期",
+     "revenue": 4373.7
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "69.4%",
+    "netIncome": "305.5億円",
+    "operatingCF": "580.7億円",
+    "operatingMargin": "10.2%",
+    "operatingProfit": "448.0億円",
+    "revenue": "4,373.7億円"
+   }
   },
   {
    "id": "6273",
    "name": "ＳＭＣ",
    "code": "6273",
    "group": "機械",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「機械」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "空気圧機器を中心とする自動制御機器（方向制御機器、駆動機器、空気圧補助機器、温調機器、センサー等）を製造・販売する自動制御機器事業のメーカー。決算期は3月期、会計基準は日本基準。netIncomeは親会社株主に帰属する当期純利益、equityRatioは自己資本比率。",
+   "commentary": "売上高は7,768.7億円→7,921.1億円→8,425.4億円、営業利益は1,962.3億円→1,902.4億円→1,905.6億円（利益率22.6%）、純利益は1,673.0億円、自己資本比率は91.5%、営業CFは1,889.2億円だった。理由について会社は、半導体・電機関連で中華圏が好調を維持し日本・北米・韓国の半導体関連が年度後半から回復して増収となった一方、原価率の上昇、人件費ならびに減価償却費の増加で営業利益は前期並みにとどまったと説明している。背景には中東情勢の緊迫化や米国関税政策による不透明感と、供給能力拡大・生産複線化に向けた積極的な設備投資がある。次に見る点は半導体・自動車・工作機械関連の需要、原価率と販管費、設備投資と営業CFである。分からないことは、関税政策や為替変動が需要と原価に与える今後の金額である。",
+   "nextCheck": "仕向地・所在地別売上高、半導体・自動車関連の需要動向、原価率、設備投資額・減価償却費、自己資本比率と営業CF。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-05-14",
+     "title": "ＳＭＣ 2026年3月期 決算短信〔日本基準〕（連結）",
+     "url": "https://s.minkabu.jp/news/media_content/2496497.pdf"
+    },
+    {
+     "date": "2025-05-14",
+     "title": "ＳＭＣ 2025年3月期 決算短信〔日本基準〕（連結）",
+     "url": "https://j-market.info/pdf/140120250513547508.pdf"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "dataNote": "2027-01-02確認。ＳＭＣは12月期ではなく3月期であり、2027-01-02時点で確定済みの直近通期は2026年3月期（2026年5月14日開示）。数値は決算短信の百万円表示を億円に換算（÷100、小数第1位、四捨五入）、operatingMarginはoperatingProfit÷revenue×100で算出（小数第1位）。2026年3月期決算短信では期中における連結範囲の重要な変更は「無」、会計方針の変更は「無」。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 89.8,
+     "netIncome": 1783.2,
+     "operatingCF": 982.1,
+     "operatingMargin": 25.3,
+     "operatingProfit": 1962.3,
+     "period": "2024年3月期",
+     "revenue": 7768.7
+    },
+    {
+     "equityRatio": 91.8,
+     "netIncome": 1563.4,
+     "operatingCF": 1966.6,
+     "operatingMargin": 24.0,
+     "operatingProfit": 1902.4,
+     "period": "2025年3月期",
+     "revenue": 7921.1
+    },
+    {
+     "equityRatio": 91.5,
+     "netIncome": 1673.0,
+     "operatingCF": 1889.2,
+     "operatingMargin": 22.6,
+     "operatingProfit": 1905.6,
+     "period": "2026年3月期",
+     "revenue": 8425.4
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "91.5%",
+    "netIncome": "1,673.0億円",
+    "operatingCF": "1,889.2億円",
+    "operatingMargin": "22.6%",
+    "operatingProfit": "1,905.6億円",
+    "revenue": "8,425.4億円"
+   }
   },
   {
    "id": "6301",
@@ -11191,34 +11989,138 @@
    "name": "住友重機械工業",
    "code": "6302",
    "group": "機械",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「機械」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "メカトロニクス、インダストリアルマシナリー、ロジスティックス＆コンストラクション、エネルギー＆ライフライン等のセグメントを持つ総合機械メーカー。決算期は12月期、会計基準は日本基準。netIncomeは親会社株主に帰属する当期純利益、equityRatioは自己資本比率。2025年12月期からレーザ関連装置と極低温冷凍機のセグメント組替えが行われ、前期数値は組替え後の区分で比較されている。",
+   "commentary": "売上高は10,815.3億円→10,711.3億円→10,668.8億円、営業利益は743.7億円→551.0億円→514.8億円（利益率4.8%）、純利益は309.4億円、自己資本比率は51.6%、営業CFは636.7億円だった。理由について会社は、受注高は1兆1,584億円（前期比24%増）となったが売上高は前期並みで、メカトロニクスとエネルギー＆ライフラインの営業利益が増えた一方、インダストリアルマシナリーは半導体関連の受注残が少なく、ロジスティックス＆コンストラクションは売上の減少と貸倒引当金増加の影響で営業利益が減ったと説明している。背景には米国の通商政策による不透明感、欧州の持ち直し、中国の景気低迷の中での需要増加がある。次に見る点は受注高と受注残、セグメント別売上高・営業利益、自己資本比率と営業CFである。分からないことは、増加した受注が売上・利益に転換する時期と採算である。",
+   "nextCheck": "受注高・受注残、セグメント別売上高・営業利益（メカトロニクス、インダストリアルマシナリー、ロジスティックス＆コンストラクション、エネルギー＆ライフライン）、自己資本比率と営業CF。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-02-10",
+     "title": "住友重機械工業 2025年12月期 決算短信〔日本基準〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/63020/081220260210553413_tse-acedjpsm-63020-20260210363020-ixbrl.htm"
+    },
+    {
+     "date": "2024-03-28",
+     "title": "住友重機械工業 有価証券報告書 第128期（2023年1月1日～2023年12月31日）",
+     "url": "https://yuho-pipeline.s10141014.workers.dev/edinet/S100T4PX.pdf"
+    },
+    {
+     "date": "2027-01-02",
+     "title": "住友重機械工業（6302）の業績・財務（出典：EDINET有価証券報告書）",
+     "url": "https://finance.limo.media/stocks/6302/financials"
     }
-   ]
+   ],
+   "accounting": "日本基準",
+   "dataNote": "2027-01-02確認。住友重機械工業は12月期であり、2027-01-02時点で確定済みの直近通期は2025年12月期（2026年2月10日開示）。数値は決算短信・有価証券報告書の百万円表示を億円に換算（÷100、小数第1位、四捨五入）、operatingMarginはoperatingProfit÷revenue×100で算出（小数第1位）。2025年12月期決算短信では期中における連結範囲の重要な変更は「無」、会計基準等の改正に伴う会計方針の変更は「有」。2023年12月期の自己資本比率51.6%はEDINET有価証券報告書を出典とする集計でも確認した。",
+   "fiscalYearEnd": "12月期",
+   "history": [
+    {
+     "equityRatio": 51.6,
+     "netIncome": 327.4,
+     "operatingCF": 653.7,
+     "operatingMargin": 6.9,
+     "operatingProfit": 743.7,
+     "period": "2023年12月期",
+     "revenue": 10815.3
+    },
+    {
+     "equityRatio": 50.8,
+     "netIncome": 77.2,
+     "operatingCF": 127.6,
+     "operatingMargin": 5.1,
+     "operatingProfit": 551.0,
+     "period": "2024年12月期",
+     "revenue": 10711.3
+    },
+    {
+     "equityRatio": 51.6,
+     "netIncome": 309.4,
+     "operatingCF": 636.7,
+     "operatingMargin": 4.8,
+     "operatingProfit": 514.8,
+     "period": "2025年12月期",
+     "revenue": 10668.8
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2025年12月期",
+   "metrics": {
+    "equityRatio": "51.6%",
+    "netIncome": "309.4億円",
+    "operatingCF": "636.7億円",
+    "operatingMargin": "4.8%",
+    "operatingProfit": "514.8億円",
+    "revenue": "10,668.8億円"
+   }
   },
   {
    "id": "6305",
    "name": "日立建機",
    "code": "6305",
    "group": "機械",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「機械」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "建設機械ビジネス（油圧ショベル、ホイールローダ等の製造・販売と部品サービス）とスペシャライズド・パーツ・サービスビジネスを持つ建設機械メーカー。決算期は3月期、会計基準はIFRS。revenueは売上収益、operatingProfitは連結損益計算書の営業利益（その他の収益・費用を含む）、netIncomeは親会社株主に帰属する当期利益、equityRatioは親会社株主持分比率。会社は連結経営成績の指標として営業利益に代え調整後営業利益（売上収益－売上原価－販売費及び一般管理費、2026年3月期1,329.5億円）を用いているため、他社の営業利益と比べる際は定義の違いに注意が必要。",
+   "commentary": "売上収益は14,059.3億円→13,712.9億円→14,054.9億円、営業利益は1,626.9億円→1,547.3億円→1,301.4億円（利益率9.3%）、純利益は731.9億円、親会社株主持分比率は48.5%、営業CFは1,642.2億円だった。理由について会社は、米州OEM事業やオセアニアの販売減少を欧州や米州独自展開事業の堅調な販売が補って増収となった一方、販売価格引き上げの効果を米国関税の影響、成長投資に伴うコスト増、地域・製品構成差の悪化が上回り、調整後営業利益は1,329.5億円（前期比8.3%減）と減益になったと説明している。在庫縮減等の取り組みで営業CFは前年度比で増加した。背景には地域ごとに濃淡のある建設機械需要と関税・コスト上昇がある。次に見る点は地域別・セグメント別売上収益と調整後営業利益、米国関税の影響額、棚卸資産と営業CF、親会社株主持分比率である。分からないことは、関税と構成差が今後の利益率に与える金額である。",
+   "nextCheck": "地域別・セグメント別売上収益と調整後営業利益、米国関税の影響、棚卸資産と営業CF、親会社株主持分比率。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-04-24",
+     "title": "日立建機 2026年3月期 決算短信〔IFRS〕（連結）（JPX）",
+     "url": "https://www2.jpx.co.jp/disc/63050/081220260424510001_tse-acedifsm-63050-20260424363050-ixbrl.htm"
+    },
+    {
+     "date": "2026-06-23",
+     "title": "日立建機 有価証券報告書 第62期（2026年3月期、EDINET）",
+     "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100YIBR.pdf"
+    },
+    {
+     "date": "2025-04-25",
+     "title": "日立建機 2025年3月期 決算短信〔IFRS〕（連結）",
+     "url": "https://assets.minkabu.jp/news/article_media_content/urn:newsml:tdnet.info:20250425523816/010120250425523816.pdf"
     }
-   ]
+   ],
+   "accounting": "IFRS",
+   "dataNote": "2027-01-02確認。数値は決算短信・有価証券報告書の百万円表示を億円に換算（÷100、小数第1位、四捨五入）、operatingMarginはoperatingProfit÷revenue×100で算出（小数第1位）。operatingProfitは連結損益計算書の営業利益で、会社の指標である調整後営業利益（2024年3月期1,680.3億円、2025年3月期1,449.9億円、2026年3月期1,329.5億円）とは異なる。2024年3月期第4四半期からスペシャライズド・パーツ・サービスビジネスのノンコア事業を非継続事業に分類しており、売上収益・営業利益等は継続事業、純利益は継続・非継続の合算である。2026年3月期決算短信では期中における連結範囲の重要な変更は「無」、会計方針の変更は「無」。",
+   "fiscalYearEnd": "3月期",
+   "history": [
+    {
+     "equityRatio": 41.6,
+     "netIncome": 932.9,
+     "operatingCF": 730.4,
+     "operatingMargin": 11.6,
+     "operatingProfit": 1626.9,
+     "period": "2024年3月期",
+     "revenue": 14059.3
+    },
+    {
+     "equityRatio": 45.2,
+     "netIncome": 814.3,
+     "operatingCF": 1439.3,
+     "operatingMargin": 11.3,
+     "operatingProfit": 1547.3,
+     "period": "2025年3月期",
+     "revenue": 13712.9
+    },
+    {
+     "equityRatio": 48.5,
+     "netIncome": 731.9,
+     "operatingCF": 1642.2,
+     "operatingMargin": 9.3,
+     "operatingProfit": 1301.4,
+     "period": "2026年3月期",
+     "revenue": 14054.9
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2026年3月期",
+   "metrics": {
+    "equityRatio": "48.5%",
+    "netIncome": "731.9億円",
+    "operatingCF": "1,642.2億円",
+    "operatingMargin": "9.3%",
+    "operatingProfit": "1,301.4億円",
+    "revenue": "14,054.9億円"
+   }
   },
   {
    "id": "6326",
@@ -11289,17 +12191,64 @@
    "name": "荏原製作所",
    "code": "6361",
    "group": "機械",
-   "status": "registered",
-   "overview": "日経平均株価構成銘柄。日経公式の業種分類は「機械」。決算の詳細分析は未実施。",
-   "commentary": "構成銘柄として登録済み。過去3期データと解説は、時価総額上位から順に一次資料（決算短信・有価証券報告書）または出典明記の集計で確認して追加する。",
-   "nextCheck": "直近通期決算短信で売上高・営業利益・親会社帰属当期利益・自己資本比率・営業CFを確認する。",
+   "status": "analyzed",
+   "overview": "建築・産業、エネルギー、インフラ、環境、精密・電子の5事業を持つポンプ・半導体製造関連装置等のメーカー。決算期は12月期、会計基準はIFRS。revenueは売上収益、netIncomeは親会社の所有者に帰属する当期利益、equityRatioは親会社所有者帰属持分比率。2027-01-02時点で2026年12月期の通期決算は未公表のため、最新確定通期は2025年12月期である。",
+   "commentary": "売上収益は7,593.3億円→8,666.7億円→9,582.9億円、営業利益は860.3億円→979.5億円→1,138.0億円（利益率11.9%）、純利益は766.3億円、親会社所有者帰属持分比率は47.0%、営業CFは407.6億円だった。理由について会社は、全セグメントで増収となり、精密・電子・環境・インフラが寄与したことに加え、前期に建築・産業で計上したのれんの減損損失が生じなかったため増益となり、受注高・売上収益・営業利益・純利益はいずれも過去最高額を更新したと説明している。一方、営業CFは営業債権の増加、契約負債の減少、営業債務の減少等で前期比601.8億円減となった。背景には生成AI向け等半導体需要の回復による精密・電子の伸びと、環境の大型案件受注がある。次に見る点はセグメント別受注高・売上収益・営業利益、営業債権と契約負債の動き、営業CFとフリーCF、親会社所有者帰属持分比率である。分からないことは、半導体需要の回復ペースと運転資本の増減が営業CFに与える今後の金額である。",
+   "nextCheck": "セグメント別受注高・売上収益・営業利益（精密・電子、環境、エネルギー等）、営業債権・契約負債、営業CF、親会社所有者帰属持分比率。",
    "sources": [
     {
-     "title": "日本経済新聞社 日経平均プロフィル「構成銘柄一覧 － 日経平均株価」（2026年10月1日定期入れ替え後、2026年12月21日取得）",
-     "date": "2026-12-21",
-     "url": "https://indexes.nikkei.co.jp/nkave/index/component"
+     "date": "2026-02-13",
+     "title": "荏原製作所 2025年12月期 決算短信〔IFRS〕（連結）",
+     "url": "https://tdnet-pdf.kabutan.jp/20260213/140120260212556825.pdf"
+    },
+    {
+     "date": "2027-01-02",
+     "title": "荏原製作所 IR財務データ（Financial Results／Cash Flows、2027-01-02確認）",
+     "url": "https://d2w.stockweather.co.jp/contents/data2web.aspx?exec=r&kcode=17n7e&service=Premium&page=EN_HA01"
     }
-   ]
+   ],
+   "accounting": "IFRS",
+   "dataNote": "2027-01-02確認。数値は決算短信等の百万円表示を億円に換算（÷100、小数第1位、四捨五入）、operatingMarginはoperatingProfit÷revenue×100で算出（小数第1位）。2024年12月期・2025年12月期と2023年12月期の持分比率は2025年12月期決算短信、2023年12月期の売上収益・営業利益・純利益・営業CFは会社のIR財務データで確認した。2025年12月期決算短信では期中における連結範囲の重要な変更は「無」、IFRSにより要求される会計方針の変更は「無」、それ以外の会計方針の変更は「有」。2024年7月1日付で1株を5株とする株式分割が行われた。",
+   "fiscalYearEnd": "12月期",
+   "history": [
+    {
+     "equityRatio": 44.8,
+     "netIncome": 602.8,
+     "operatingCF": 700.1,
+     "operatingMargin": 11.3,
+     "operatingProfit": 860.3,
+     "period": "2023年12月期",
+     "revenue": 7593.3
+    },
+    {
+     "equityRatio": 47.1,
+     "netIncome": 714.0,
+     "operatingCF": 1009.4,
+     "operatingMargin": 11.3,
+     "operatingProfit": 979.5,
+     "period": "2024年12月期",
+     "revenue": 8666.7
+    },
+    {
+     "equityRatio": 47.0,
+     "netIncome": 766.3,
+     "operatingCF": 407.6,
+     "operatingMargin": 11.9,
+     "operatingProfit": 1138.0,
+     "period": "2025年12月期",
+     "revenue": 9582.9
+    }
+   ],
+   "historyUnit": "億円",
+   "latestPeriod": "2025年12月期",
+   "metrics": {
+    "equityRatio": "47.0%",
+    "netIncome": "766.3億円",
+    "operatingCF": "407.6億円",
+    "operatingMargin": "11.9%",
+    "operatingProfit": "1,138.0億円",
+    "revenue": "9,582.9億円"
+   }
   },
   {
    "id": "6367",
